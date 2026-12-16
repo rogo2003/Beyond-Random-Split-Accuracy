@@ -1,0 +1,161 @@
+{
+  "dataset": {
+    "key": "sri_lankan",
+    "display_name": "Sri Lankan Tea Leaf Dataset",
+    "source_url": "https://data.mendeley.com/datasets/sjmy6k24d6",
+    "license": "CC BY 4.0",
+    "expected_classes": 6,
+    "root": "..\\Sri Lankan Tea Leaf Dataset",
+    "doi": "10.17632/sjmy6k24d6.4",
+    "repository_version": "4",
+    "reported_counts": {
+      "raw_images": 1791,
+      "offline_augmented_version_images": 5968
+    },
+    "notes": [
+      "Treat raw and offline-augmented collections as linked versions, not independent images."
+    ],
+    "raw_subdir": "original",
+    "augmented_subdir": "augmented",
+    "metadata_file": null,
+    "has_offline_augmentation": true,
+    "generic_folders": [
+      "data",
+      "dataset",
+      "images",
+      "image",
+      "train",
+      "training",
+      "test",
+      "validation",
+      "valid",
+      "val",
+      "original",
+      "raw",
+      "augmented"
+    ],
+    "class_aliases": {
+      "algal_leaf_spot": "algal leaf spot",
+      "black_blight": "black blight",
+      "blister_blight": "blister blight",
+      "gray_blight": "gray blight",
+      "spider_mites": "spider mites"
+    }
+  },
+  "root": "C:\\Users\\garba_24000002\\Documents\\Ibrahim\\Tea leaf paper\\Sri Lankan Tea Leaf Dataset",
+  "metadata_path": "data\\metadata\\sri_lankan_augmentation_links.csv",
+  "split_seed": 42,
+  "near_duplicate_hamming": 0,
+  "manifest_sha256": "41156c98847f4bc26d0b0d482012696405e14e2abf7c7fbbf9d2ce1eb182dc07",
+  "manifest_content_sha256": "60f7848970301f103ded8f5838d9a905c44aacb991cdf28417ea4aa7acf1871b",
+  "n_filename_heuristic_augmented": 0,
+  "augmentation_heuristic_audit": null,
+  "class_to_idx": {
+    "algal leaf spot": 0,
+    "black blight": 1,
+    "blister blight": 2,
+    "gray blight": 3,
+    "healthy": 4,
+    "spider mites": 5
+  },
+  "n_discovered": 7759,
+  "n_included": 5749,
+  "n_invalid": 0,
+  "n_independent_groups": 1615,
+  "split_counts": {
+    "algal leaf spot": {
+      "test": 63,
+      "train": 1169,
+      "val": 63
+    },
+    "black blight": {
+      "test": 52,
+      "train": 958,
+      "val": 52
+    },
+    "blister blight": {
+      "test": 13,
+      "train": 776,
+      "val": 13
+    },
+    "gray blight": {
+      "test": 65,
+      "train": 1207,
+      "val": 65
+    },
+    "healthy": {
+      "test": 50,
+      "train": 951,
+      "val": 50
+    },
+    "spider mites": {
+      "test": 4,
+      "train": 84,
+      "val": 114
+    }
+  },
+  "raw_split_counts": {
+    "algal leaf spot": {
+      "test": 63,
+      "train": 291,
+      "val": 63
+    },
+    "black blight": {
+      "test": 52,
+      "train": 241,
+      "val": 52
+    },
+    "blister blight": {
+      "test": 13,
+      "train": 100,
+      "val": 13
+    },
+    "gray blight": {
+      "test": 65,
+      "train": 301,
+      "val": 65
+    },
+    "healthy": {
+      "test": 50,
+      "train": 234,
+      "val": 50
+    },
+    "spider mites": {
+      "test": 4,
+      "train": 20,
+      "val": 114
+    }
+  },
+  "augmentation_counts": {
+    "algal leaf spot": {
+      "train": 878
+    },
+    "black blight": {
+      "train": 717
+    },
+    "blister blight": {
+      "train": 676
+    },
+    "gray blight": {
+      "train": 906
+    },
+    "healthy": {
+      "train": 717
+    },
+    "spider mites": {
+      "train": 64
+    }
+  },
+  "invalid_images": [],
+  "duplicate_conflicts": [],
+  "augmentation_link_methods": [
+    [
+      "metadata",
+      6094
+    ],
+    [
+      "raw_filename",
+      1665
+    ]
+  ]
+}

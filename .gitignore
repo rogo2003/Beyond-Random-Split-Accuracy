@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Outputs created by the pipeline (archived on Zenodo, not in git)
+runs/
+runs_tau0/
+audits/
+checkpoints/
+tables/
+figures/
+data/cache/
+*.log
+
+# Models and arrays
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.npy
+*.npz
+
+# Images (never redistributed)
+*.jpg
+*.jpeg
+*.png
+
+# Local LaTeX builds
+*.aux
+*.fdb_latexmk
+*.fls
+*.out
+*.pdf

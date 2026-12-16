@@ -1,0 +1,22 @@
+{
+  "source_manifest": "data\\manifests\\tea_leaf_disease.csv",
+  "target_manifest": "data\\manifests\\sri_lankan.csv",
+  "taxonomy_map": "configs\\taxonomy_map.json",
+  "source_dataset": "tea_leaf_disease",
+  "target_dataset": "sri_lankan",
+  "canonical_classes": [
+    "algal leaf spot",
+    "gray blight",
+    "healthy"
+  ],
+  "class_to_idx": {
+    "algal leaf spot": 0,
+    "gray blight": 1,
+    "healthy": 2
+  },
+  "source_train_n": 2100,
+  "source_val_n": 450,
+  "target_test_n": 178,
+  "target_duplicate_exclusions": [],
+  "manifest_sha256": "aeb07b42751bfc567b94fc2e1f12d140b9baf888c7fea41a78c8abeaf9a15e18"
+}

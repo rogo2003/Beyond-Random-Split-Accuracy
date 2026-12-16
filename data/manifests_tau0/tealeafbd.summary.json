@@ -1,0 +1,146 @@
+{
+  "dataset": {
+    "key": "tealeafbd",
+    "display_name": "teaLeafBD: Tea Leaf Disease Detection",
+    "source_url": "https://www.kaggle.com/datasets/bmshahriaalam/tealeafbd-tea-leaf-disease-detection",
+    "license": "CC BY 4.0",
+    "expected_classes": 7,
+    "root": "..\\teaLeafBD",
+    "doi": "10.17632/744vznw5k2.3",
+    "repository_version": "3",
+    "reported_counts": {
+      "repository_images": 5276
+    },
+    "notes": [
+      "Repository version 3 reports 5,276 images; some associated publications report 5,278. Use the immutable manifest count and explain any discrepancy."
+    ],
+    "raw_subdir": null,
+    "augmented_subdir": null,
+    "metadata_file": null,
+    "has_offline_augmentation": false,
+    "generic_folders": [
+      "data",
+      "dataset",
+      "images",
+      "image",
+      "train",
+      "training",
+      "test",
+      "validation",
+      "valid",
+      "val",
+      "original",
+      "raw",
+      "augmented"
+    ],
+    "class_aliases": {
+      "healthy leaf": "healthy",
+      "tea algal leaf spot": "algal leaf spot",
+      "red spider": "red spider"
+    }
+  },
+  "root": "C:\\Users\\garba_24000002\\Documents\\Ibrahim\\Tea leaf paper\\teaLeafBD",
+  "metadata_path": null,
+  "split_seed": 42,
+  "near_duplicate_hamming": 0,
+  "manifest_sha256": "47fd9cb3f3ba715815a373032b39fb72ca61d46d340fda456d775d709b6a243d",
+  "manifest_content_sha256": "eca081a2b736f2b284c4990ce552b7b9123debad6543e3a46271d6be787fff4a",
+  "n_filename_heuristic_augmented": 0,
+  "augmentation_heuristic_audit": null,
+  "class_to_idx": {
+    "algal leaf spot": 0,
+    "brown blight": 1,
+    "gray blight": 2,
+    "green mirid bug": 3,
+    "healthy": 4,
+    "helopeltis": 5,
+    "red spider": 6
+  },
+  "n_discovered": 5276,
+  "n_included": 5276,
+  "n_invalid": 0,
+  "n_independent_groups": 5275,
+  "split_counts": {
+    "algal leaf spot": {
+      "test": 63,
+      "train": 292,
+      "val": 63
+    },
+    "brown blight": {
+      "test": 76,
+      "train": 354,
+      "val": 76
+    },
+    "gray blight": {
+      "test": 152,
+      "train": 709,
+      "val": 152
+    },
+    "green mirid bug": {
+      "test": 192,
+      "train": 898,
+      "val": 192
+    },
+    "healthy": {
+      "test": 140,
+      "train": 655,
+      "val": 140
+    },
+    "helopeltis": {
+      "test": 91,
+      "train": 425,
+      "val": 91
+    },
+    "red spider": {
+      "test": 77,
+      "train": 361,
+      "val": 77
+    }
+  },
+  "raw_split_counts": {
+    "algal leaf spot": {
+      "test": 63,
+      "train": 292,
+      "val": 63
+    },
+    "brown blight": {
+      "test": 76,
+      "train": 354,
+      "val": 76
+    },
+    "gray blight": {
+      "test": 152,
+      "train": 709,
+      "val": 152
+    },
+    "green mirid bug": {
+      "test": 192,
+      "train": 898,
+      "val": 192
+    },
+    "healthy": {
+      "test": 140,
+      "train": 655,
+      "val": 140
+    },
+    "helopeltis": {
+      "test": 91,
+      "train": 425,
+      "val": 91
+    },
+    "red spider": {
+      "test": 77,
+      "train": 361,
+      "val": 77
+    }
+  },
+  "augmentation_counts": {},
+  "invalid_images": [],
+  "duplicate_conflicts": [],
+  "augmentation_link_methods": [
+    [
+      "raw_filename",
+      5276
+    ]
+  ]
+}

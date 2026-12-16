@@ -1,0 +1,50 @@
+{
+  "dataset": {
+    "key": "tealeafdiseasebd",
+    "display_name": "TeaLeafDiseaseBD (Bangladesh, black background)",
+    "source_url": "https://data.mendeley.com/datasets/jcvxm4gh7d/3",
+    "license": "CC BY 4.0",
+    "expected_classes": 7,
+    "root": "data\\external\\tealeafdiseasebd",
+    "doi": "10.17632/jcvxm4gh7d.3",
+    "repository_version": "3",
+    "reported_counts": {},
+    "notes": [
+      "Munna et al. (2026); Sylhet, Sreemangal, Habiganj; same region as TeaLeafBD, so the cross-dataset duplicate check against TeaLeafBD matters."
+    ],
+    "raw_subdir": null,
+    "augmented_subdir": null,
+    "metadata_file": null,
+    "has_offline_augmentation": false,
+    "generic_folders": [
+      "data",
+      "dataset",
+      "images",
+      "image",
+      "train",
+      "training",
+      "test",
+      "validation",
+      "valid",
+      "val",
+      "original",
+      "raw",
+      "augmented"
+    ],
+    "class_aliases": {}
+  },
+  "n_raw_images": 13085,
+  "n_invalid": 0,
+  "class_counts": {
+    "red rust": 2131,
+    "brown blight": 1957,
+    "gray blight": 1949,
+    "helopelties": 1879,
+    "algal leaf spot": 1799,
+    "healthy": 1782,
+    "red spider": 1588
+  },
+  "n_duplicate_groups": 13082,
+  "n_conflicts": 0,
+  "hamming": 0
+}

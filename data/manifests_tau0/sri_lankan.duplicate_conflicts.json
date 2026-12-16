@@ -1,0 +1,962 @@
+[
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "black blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000206.jpg",
+      "original/Black_blight/Black_blight_000216.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "black blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000254.jpg",
+      "original/Black_blight/Black_blight_000216.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "black blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_00062.jpg",
+      "original/Black_blight/Black_blight_000216.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "black blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000206.jpg",
+      "original/Black_blight/Black_blight_00024.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "black blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000254.jpg",
+      "original/Black_blight/Black_blight_00024.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "black blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_00062.jpg",
+      "original/Black_blight/Black_blight_00024.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "blister blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000206.jpg",
+      "original/Blister_blight/Blister_blight_1.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "blister blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000254.jpg",
+      "original/Blister_blight/Blister_blight_1.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "blister blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_00062.jpg",
+      "original/Blister_blight/Blister_blight_1.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "blister blight"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_000216.jpg",
+      "original/Blister_blight/Blister_blight_1.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "blister blight"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_00024.jpg",
+      "original/Blister_blight/Blister_blight_1.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "blister blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000206.jpg",
+      "original/Blister_blight/Blister_blight_3.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "blister blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000254.jpg",
+      "original/Blister_blight/Blister_blight_3.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "blister blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_00062.jpg",
+      "original/Blister_blight/Blister_blight_3.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "blister blight"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_000216.jpg",
+      "original/Blister_blight/Blister_blight_3.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "blister blight"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_00024.jpg",
+      "original/Blister_blight/Blister_blight_3.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000170.jpg",
+      "original/Gray_blight/Gray_blight_00011.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_000287.jpg",
+      "original/Gray_blight/Gray_blight_000145.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_00066.jpg",
+      "original/Gray_blight/Gray_blight_000154.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000206.jpg",
+      "original/Gray_blight/Gray_blight_000160.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000254.jpg",
+      "original/Gray_blight/Gray_blight_000160.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_00062.jpg",
+      "original/Gray_blight/Gray_blight_000160.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_000216.jpg",
+      "original/Gray_blight/Gray_blight_000160.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_00024.jpg",
+      "original/Gray_blight/Gray_blight_000160.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "blister blight",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Blister_blight/Blister_blight_1.jpg",
+      "original/Gray_blight/Gray_blight_000160.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "blister blight",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Blister_blight/Blister_blight_3.jpg",
+      "original/Gray_blight/Gray_blight_000160.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_000325.jpg",
+      "original/Gray_blight/Gray_blight_000187.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_000257.jpg",
+      "original/Gray_blight/Gray_blight_000336.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000166.jpg",
+      "original/Gray_blight/Gray_blight_000428.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000206.jpg",
+      "original/Gray_blight/Gray_blight_0009.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000254.jpg",
+      "original/Gray_blight/Gray_blight_0009.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_00062.jpg",
+      "original/Gray_blight/Gray_blight_0009.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_000216.jpg",
+      "original/Gray_blight/Gray_blight_0009.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_00024.jpg",
+      "original/Gray_blight/Gray_blight_0009.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "blister blight",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Blister_blight/Blister_blight_1.jpg",
+      "original/Gray_blight/Gray_blight_0009.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "blister blight",
+      "gray blight"
+    ],
+    "paths": [
+      "original/Blister_blight/Blister_blight_3.jpg",
+      "original/Gray_blight/Gray_blight_0009.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000134.jpg",
+      "original/Healthy/Healthy_000121.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000206.jpg",
+      "original/Healthy/Healthy_000128.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000254.jpg",
+      "original/Healthy/Healthy_000128.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_00062.jpg",
+      "original/Healthy/Healthy_000128.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_000216.jpg",
+      "original/Healthy/Healthy_000128.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_00024.jpg",
+      "original/Healthy/Healthy_000128.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "blister blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Blister_blight/Blister_blight_1.jpg",
+      "original/Healthy/Healthy_000128.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "blister blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Blister_blight/Blister_blight_3.jpg",
+      "original/Healthy/Healthy_000128.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "gray blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Gray_blight/Gray_blight_000160.jpg",
+      "original/Healthy/Healthy_000128.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "gray blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Gray_blight/Gray_blight_0009.jpg",
+      "original/Healthy/Healthy_000128.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000257.jpg",
+      "original/Healthy/Healthy_000131.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000134.jpg",
+      "original/Healthy/Healthy_000138.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000206.jpg",
+      "original/Healthy/Healthy_000139.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000254.jpg",
+      "original/Healthy/Healthy_000139.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_00062.jpg",
+      "original/Healthy/Healthy_000139.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_000216.jpg",
+      "original/Healthy/Healthy_000139.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_00024.jpg",
+      "original/Healthy/Healthy_000139.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "blister blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Blister_blight/Blister_blight_1.jpg",
+      "original/Healthy/Healthy_000139.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "blister blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Blister_blight/Blister_blight_3.jpg",
+      "original/Healthy/Healthy_000139.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "gray blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Gray_blight/Gray_blight_000160.jpg",
+      "original/Healthy/Healthy_000139.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "gray blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Gray_blight/Gray_blight_0009.jpg",
+      "original/Healthy/Healthy_000139.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000206.jpg",
+      "original/Healthy/Healthy_000140.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000254.jpg",
+      "original/Healthy/Healthy_000140.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_00062.jpg",
+      "original/Healthy/Healthy_000140.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_000216.jpg",
+      "original/Healthy/Healthy_000140.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_00024.jpg",
+      "original/Healthy/Healthy_000140.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "blister blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Blister_blight/Blister_blight_1.jpg",
+      "original/Healthy/Healthy_000140.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "blister blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Blister_blight/Blister_blight_3.jpg",
+      "original/Healthy/Healthy_000140.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "gray blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Gray_blight/Gray_blight_000160.jpg",
+      "original/Healthy/Healthy_000140.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "gray blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Gray_blight/Gray_blight_0009.jpg",
+      "original/Healthy/Healthy_000140.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000206.jpg",
+      "original/Healthy/Healthy_000148.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000254.jpg",
+      "original/Healthy/Healthy_000148.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_00062.jpg",
+      "original/Healthy/Healthy_000148.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_000216.jpg",
+      "original/Healthy/Healthy_000148.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "black blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Black_blight/Black_blight_00024.jpg",
+      "original/Healthy/Healthy_000148.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "blister blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Blister_blight/Blister_blight_1.jpg",
+      "original/Healthy/Healthy_000148.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "blister blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Blister_blight/Blister_blight_3.jpg",
+      "original/Healthy/Healthy_000148.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "gray blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Gray_blight/Gray_blight_000160.jpg",
+      "original/Healthy/Healthy_000148.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "gray blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Gray_blight/Gray_blight_0009.jpg",
+      "original/Healthy/Healthy_000148.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "gray blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Gray_blight/Gray_blight_000161.jpg",
+      "original/Healthy/Healthy_000159.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_00072.jpg",
+      "original/Healthy/Healthy_000162.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "algal leaf spot",
+      "healthy"
+    ],
+    "paths": [
+      "original/Algal_leaf_spot/Algal_leaf_spot_000203.jpg",
+      "original/Healthy/Healthy_000221.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "gray blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Gray_blight/Gray_blight_000430.jpg",
+      "original/Healthy/Healthy_000238.jpg"
+    ]
+  },
+  {
+    "type": "near_cross_class",
+    "hamming_distance": 0,
+    "labels": [
+      "gray blight",
+      "healthy"
+    ],
+    "paths": [
+      "original/Gray_blight/Gray_blight_000331.jpg",
+      "original/Healthy/Healthy_000249.jpg"
+    ]
+  }
+]

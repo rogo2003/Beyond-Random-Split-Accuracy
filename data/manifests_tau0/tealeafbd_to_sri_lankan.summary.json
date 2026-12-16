@@ -1,0 +1,22 @@
+{
+  "source_manifest": "data\\manifests\\tealeafbd.csv",
+  "target_manifest": "data\\manifests\\sri_lankan.csv",
+  "taxonomy_map": "configs\\taxonomy_map.json",
+  "source_dataset": "tealeafbd",
+  "target_dataset": "sri_lankan",
+  "canonical_classes": [
+    "algal leaf spot",
+    "gray blight",
+    "healthy"
+  ],
+  "class_to_idx": {
+    "algal leaf spot": 0,
+    "gray blight": 1,
+    "healthy": 2
+  },
+  "source_train_n": 1656,
+  "source_val_n": 355,
+  "target_test_n": 178,
+  "target_duplicate_exclusions": [],
+  "manifest_sha256": "538d0b65c83c2e3ea2663b32442041896c348564cfc06b607d617642ba07c835"
+}

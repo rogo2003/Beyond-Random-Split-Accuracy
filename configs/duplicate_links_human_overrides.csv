@@ -1,0 +1,11 @@
+dataset,a_relative_path,b_relative_path,change
+tealeafbd,7. Healthy leaf/healthy_00166.jpg,7. Healthy leaf/healthy_00167.jpg,removed
+tealeafbd,6. Green mirid bug/green_mirid_bug_00965.jpg,6. Green mirid bug/green_mirid_bug_00966.jpg,removed
+tealeafbd,6. Green mirid bug/green_mirid_bug_00899.jpg,6. Green mirid bug/green_mirid_bug_00901.jpg,removed
+tealeafbd,4. Helopeltis/helopeltis_00146.jpg,4. Helopeltis/helopeltis_00147.jpg,added
+tealeafbd,7. Healthy leaf/healthy_00798.jpg,7. Healthy leaf/healthy_00799.jpg,added
+tea_leaf_disease,healthy/20220101_102550.jpg,healthy/20220101_100806.jpg,added
+sri_lankan,original/Healthy/Healthy_000212.jpg,original/Healthy/Healthy_000229.jpg,added
+tealeafbd,4. Helopeltis/helopeltis_00054.jpg,4. Helopeltis/helopeltis_00055.jpg,added
+tealeafbd,4. Helopeltis/helopeltis_00312.jpg,4. Helopeltis/helopeltis_00313.jpg,added
+tea_leaf_disease,healthy/20220101_102041.jpg,healthy/20220101_103939.jpg,added

@@ -1,0 +1,790 @@
+dataset,a_relative_path,b_relative_path,a_label,b_label,source,evidence,verdict,reviewer,review_date
+sri_lankan,original/Algal_leaf_spot/Algal_leaf_spot_000299.jpg,original/Algal_leaf_spot/Algal_leaf_spot_000301.jpg,algal leaf spot,algal leaf spot,sscd_sample_review,cos=0.888; sampled,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Algal_leaf_spot/Algal_leaf_spot_000406.jpg,original/Algal_leaf_spot/Algal_leaf_spot_000407.jpg,algal leaf spot,algal leaf spot,sscd_sample_review,cos=0.862; sampled,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Black_blight/Black_blight_00010.jpg,original/Black_blight/Black_blight_000248.jpg,black blight,black blight,sscd_bin_rule,cos=0.987; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Black_blight/Black_blight_000160.jpg,original/Black_blight/Black_blight_000161.jpg,black blight,black blight,sscd_sample_review,cos=0.886; sampled,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Black_blight/Black_blight_000202.jpg,original/Black_blight/Black_blight_000203.jpg,black blight,black blight,hash_band_review,hamming=7,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Black_blight/Black_blight_000210.jpg,original/Black_blight/Black_blight_000211.jpg,black blight,black blight,sscd_sample_review,cos=0.883; sampled,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Black_blight/Black_blight_000235.jpg,original/Black_blight/Black_blight_000236.jpg,black blight,black blight,sscd_bin_rule,cos=0.916; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_1.jpg,original/Blister_blight/Blister_blight_3.jpg,blister blight,blister blight,hash_band_review,hamming=1,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_10.jpg,original/Blister_blight/Blister_blight_12.jpg,blister blight,blister blight,hash_band_review,hamming=13,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_10.jpg,original/Blister_blight/Blister_blight_39.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_10.jpg,original/Blister_blight/Blister_blight_43.jpg,blister blight,blister blight,hash_band_review,hamming=13,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_100.jpg,original/Blister_blight/Blister_blight_71.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.999; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_102.jpg,original/Blister_blight/Blister_blight_83.jpg,blister blight,blister blight,hash_band_review,hamming=1,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_103.jpg,original/Blister_blight/Blister_blight_70.jpg,blister blight,blister blight,hash_band_review,hamming=2,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_104.jpg,original/Blister_blight/Blister_blight_106.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.999; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_105.jpg,original/Blister_blight/Blister_blight_75.jpg,blister blight,blister blight,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_109.jpg,original/Blister_blight/Blister_blight_78.jpg,blister blight,blister blight,hash_band_review,hamming=1,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_11.jpg,original/Blister_blight/Blister_blight_40.jpg,blister blight,blister blight,hash_band_review,hamming=1,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_110.jpg,original/Blister_blight/Blister_blight_80.jpg,blister blight,blister blight,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_112.jpg,original/Blister_blight/Blister_blight_82.jpg,blister blight,blister blight,hash_band_review,hamming=3,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_114.jpg,original/Blister_blight/Blister_blight_87.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.999; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_116.jpg,original/Blister_blight/Blister_blight_89.jpg,blister blight,blister blight,hash_band_review,hamming=1,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_118.jpg,original/Blister_blight/Blister_blight_91.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_12.jpg,original/Blister_blight/Blister_blight_39.jpg,blister blight,blister blight,hash_band_review,hamming=13,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_12.jpg,original/Blister_blight/Blister_blight_43.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_13.jpg,original/Blister_blight/Blister_blight_14.jpg,blister blight,blister blight,hash_band_review,hamming=13,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_13.jpg,original/Blister_blight/Blister_blight_15.jpg,blister blight,blister blight,hash_band_review,hamming=12,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_13.jpg,original/Blister_blight/Blister_blight_44.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_13.jpg,original/Blister_blight/Blister_blight_45.jpg,blister blight,blister blight,hash_band_review,hamming=12,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_14.jpg,original/Blister_blight/Blister_blight_15.jpg,blister blight,blister blight,hash_band_review,hamming=1,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_14.jpg,original/Blister_blight/Blister_blight_44.jpg,blister blight,blister blight,hash_band_review,hamming=13,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_14.jpg,original/Blister_blight/Blister_blight_45.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.992; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_15.jpg,original/Blister_blight/Blister_blight_44.jpg,blister blight,blister blight,hash_band_review,hamming=12,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_15.jpg,original/Blister_blight/Blister_blight_45.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_16.jpg,original/Blister_blight/Blister_blight_47.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_17.jpg,original/Blister_blight/Blister_blight_48.jpg,blister blight,blister blight,hash_band_review,hamming=1,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_18.jpg,original/Blister_blight/Blister_blight_19.jpg,blister blight,blister blight,hash_band_review,hamming=1,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_18.jpg,original/Blister_blight/Blister_blight_50.jpg,blister blight,blister blight,hash_band_review,hamming=1,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_18.jpg,original/Blister_blight/Blister_blight_51.jpg,blister blight,blister blight,hash_band_review,hamming=1,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_19.jpg,original/Blister_blight/Blister_blight_50.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.988; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_19.jpg,original/Blister_blight/Blister_blight_51.jpg,blister blight,blister blight,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_22.jpg,original/Blister_blight/Blister_blight_25.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.986; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_22.jpg,original/Blister_blight/Blister_blight_53.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_22.jpg,original/Blister_blight/Blister_blight_59.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.986; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_23.jpg,original/Blister_blight/Blister_blight_54.jpg,blister blight,blister blight,hash_band_review,hamming=1,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_24.jpg,original/Blister_blight/Blister_blight_56.jpg,blister blight,blister blight,hash_band_review,hamming=1,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_25.jpg,original/Blister_blight/Blister_blight_53.jpg,blister blight,blister blight,hash_band_review,hamming=1,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_25.jpg,original/Blister_blight/Blister_blight_59.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_26.jpg,original/Blister_blight/Blister_blight_60.jpg,blister blight,blister blight,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_27.jpg,original/Blister_blight/Blister_blight_29.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.999; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_27.jpg,original/Blister_blight/Blister_blight_62.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_27.jpg,original/Blister_blight/Blister_blight_65.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.999; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_28.jpg,original/Blister_blight/Blister_blight_63.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_29.jpg,original/Blister_blight/Blister_blight_62.jpg,blister blight,blister blight,hash_band_review,hamming=3,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_29.jpg,original/Blister_blight/Blister_blight_65.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_30.jpg,original/Blister_blight/Blister_blight_31.jpg,blister blight,blister blight,hash_band_review,hamming=2,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_30.jpg,original/Blister_blight/Blister_blight_67.jpg,blister blight,blister blight,hash_band_review,hamming=2,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_30.jpg,original/Blister_blight/Blister_blight_68.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_31.jpg,original/Blister_blight/Blister_blight_67.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_31.jpg,original/Blister_blight/Blister_blight_68.jpg,blister blight,blister blight,hash_band_review,hamming=2,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_32.jpg,original/Blister_blight/Blister_blight_36.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.964; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_32.jpg,original/Blister_blight/Blister_blight_5.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_32.jpg,original/Blister_blight/Blister_blight_7.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.964; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_33.jpg,original/Blister_blight/Blister_blight_69.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_34.jpg,original/Blister_blight/Blister_blight_6.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_35.jpg,original/Blister_blight/Blister_blight_72.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_36.jpg,original/Blister_blight/Blister_blight_5.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.963; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_36.jpg,original/Blister_blight/Blister_blight_7.jpg,blister blight,blister blight,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_37.jpg,original/Blister_blight/Blister_blight_8.jpg,blister blight,blister blight,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_37.jpg,original/Blister_blight/Blister_blight_9.jpg,blister blight,blister blight,hash_band_review,hamming=6,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_38.jpg,original/Blister_blight/Blister_blight_41.jpg,blister blight,blister blight,hash_band_review,hamming=9,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_38.jpg,original/Blister_blight/Blister_blight_42.jpg,blister blight,blister blight,hash_band_review,hamming=9,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_38.jpg,original/Blister_blight/Blister_blight_74.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_38.jpg,original/Blister_blight/Blister_blight_76.jpg,blister blight,blister blight,hash_band_review,hamming=9,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_38.jpg,original/Blister_blight/Blister_blight_77.jpg,blister blight,blister blight,hash_band_review,hamming=9,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_39.jpg,original/Blister_blight/Blister_blight_43.jpg,blister blight,blister blight,hash_band_review,hamming=13,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_41.jpg,original/Blister_blight/Blister_blight_42.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.987; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_41.jpg,original/Blister_blight/Blister_blight_74.jpg,blister blight,blister blight,hash_band_review,hamming=9,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_41.jpg,original/Blister_blight/Blister_blight_76.jpg,blister blight,blister blight,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_41.jpg,original/Blister_blight/Blister_blight_77.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_42.jpg,original/Blister_blight/Blister_blight_74.jpg,blister blight,blister blight,hash_band_review,hamming=9,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_42.jpg,original/Blister_blight/Blister_blight_76.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_42.jpg,original/Blister_blight/Blister_blight_77.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.987; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_44.jpg,original/Blister_blight/Blister_blight_45.jpg,blister blight,blister blight,hash_band_review,hamming=12,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_46.jpg,original/Blister_blight/Blister_blight_81.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_49.jpg,original/Blister_blight/Blister_blight_86.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.999; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_5.jpg,original/Blister_blight/Blister_blight_7.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.964; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_50.jpg,original/Blister_blight/Blister_blight_51.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.987; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_52.jpg,original/Blister_blight/Blister_blight_88.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_53.jpg,original/Blister_blight/Blister_blight_59.jpg,blister blight,blister blight,hash_band_review,hamming=2,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_55.jpg,original/Blister_blight/Blister_blight_90.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.999; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_57.jpg,original/Blister_blight/Blister_blight_98.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.999; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_58.jpg,original/Blister_blight/Blister_blight_92.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_61.jpg,original/Blister_blight/Blister_blight_95.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_62.jpg,original/Blister_blight/Blister_blight_65.jpg,blister blight,blister blight,hash_band_review,hamming=3,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_64.jpg,original/Blister_blight/Blister_blight_97.jpg,blister blight,blister blight,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_66.jpg,original/Blister_blight/Blister_blight_99.jpg,blister blight,blister blight,hash_band_review,hamming=1,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_67.jpg,original/Blister_blight/Blister_blight_68.jpg,blister blight,blister blight,hash_band_review,hamming=2,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_74.jpg,original/Blister_blight/Blister_blight_76.jpg,blister blight,blister blight,hash_band_review,hamming=9,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_74.jpg,original/Blister_blight/Blister_blight_77.jpg,blister blight,blister blight,hash_band_review,hamming=9,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_76.jpg,original/Blister_blight/Blister_blight_77.jpg,blister blight,blister blight,sscd_bin_rule,cos=0.988; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Blister_blight/Blister_blight_8.jpg,original/Blister_blight/Blister_blight_9.jpg,blister blight,blister blight,hash_band_review,hamming=6,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Gray_blight/Gray_blight_000324.jpg,original/Gray_blight/Gray_blight_000334.jpg,gray blight,gray blight,sscd_individual,cos=0.900,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Gray_blight/Gray_blight_000338.jpg,original/Gray_blight/Gray_blight_000339.jpg,gray blight,gray blight,hash_band_review,hamming=6,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Gray_blight/Gray_blight_000347.jpg,original/Gray_blight/Gray_blight_000348.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.954; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Gray_blight/Gray_blight_000365.jpg,original/Gray_blight/Gray_blight_00080.jpg,gray blight,gray blight,sscd_sample_review,cos=0.825; sampled,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Gray_blight/Gray_blight_000370.jpg,original/Gray_blight/Gray_blight_000371.jpg,gray blight,gray blight,sscd_sample_review,cos=0.899; sampled,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Gray_blight/Gray_blight_000385.jpg,original/Gray_blight/Gray_blight_000387.jpg,gray blight,gray blight,sscd_individual,cos=0.851,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Gray_blight/Gray_blight_000393.jpg,original/Gray_blight/Gray_blight_00091.jpg,gray blight,gray blight,hash_band_review,hamming=16,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Gray_blight/Gray_blight_000398.jpg,original/Gray_blight/Gray_blight_000399.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.918; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Gray_blight/Gray_blight_000413.jpg,original/Gray_blight/Gray_blight_000414.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.902; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Gray_blight/Gray_blight_000417.jpg,original/Gray_blight/Gray_blight_00092.jpg,gray blight,gray blight,sscd_sample_review,cos=0.896; sampled,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Healthy/Healthy_0001.jpg,original/Healthy/Healthy_000267.jpg,healthy,healthy,hash_band_review,hamming=13,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Healthy/Healthy_000212.jpg,original/Healthy/Healthy_000229.jpg,healthy,healthy,human_second_review,cos=0.861; blind third_reviewer,near-duplicate,Aliyu Tetengi Ibrahim; Ibrahim Hayatu Hassan; Vijayakanthan Ganesalingam,2026-10-03
+sri_lankan,original/Spider_mites/Spider_mites_0001.jpg,original/Spider_mites/Spider_mites_00079.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00010.jpg,original/Spider_mites/Spider_mites_000131.jpg,spider mites,spider mites,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000100.jpg,original/Spider_mites/Spider_mites_00039.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000101.jpg,original/Spider_mites/Spider_mites_00040.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000102.jpg,original/Spider_mites/Spider_mites_000129.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000103.jpg,original/Spider_mites/Spider_mites_00041.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000104.jpg,original/Spider_mites/Spider_mites_00038.jpg,spider mites,spider mites,sscd_sample_review,cos=0.875; sampled,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000104.jpg,original/Spider_mites/Spider_mites_00042.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000104.jpg,original/Spider_mites/Spider_mites_00097.jpg,spider mites,spider mites,sscd_sample_review,cos=0.875; sampled,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000105.jpg,original/Spider_mites/Spider_mites_00043.jpg,spider mites,spider mites,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000106.jpg,original/Spider_mites/Spider_mites_00045.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000107.jpg,original/Spider_mites/Spider_mites_00046.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000108.jpg,original/Spider_mites/Spider_mites_00047.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000109.jpg,original/Spider_mites/Spider_mites_00048.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00011.jpg,original/Spider_mites/Spider_mites_00067.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000110.jpg,original/Spider_mites/Spider_mites_000135.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000111.jpg,original/Spider_mites/Spider_mites_00055.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000112.jpg,original/Spider_mites/Spider_mites_00049.jpg,spider mites,spider mites,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000113.jpg,original/Spider_mites/Spider_mites_00051.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000114.jpg,original/Spider_mites/Spider_mites_000130.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000115.jpg,original/Spider_mites/Spider_mites_00052.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000116.jpg,original/Spider_mites/Spider_mites_00053.jpg,spider mites,spider mites,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000117.jpg,original/Spider_mites/Spider_mites_00056.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000118.jpg,original/Spider_mites/Spider_mites_00057.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000119.jpg,original/Spider_mites/Spider_mites_00058.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00012.jpg,original/Spider_mites/Spider_mites_00015.jpg,spider mites,spider mites,hash_band_review,hamming=15,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00012.jpg,original/Spider_mites/Spider_mites_00068.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00012.jpg,original/Spider_mites/Spider_mites_00069.jpg,spider mites,spider mites,hash_band_review,hamming=15,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000120.jpg,original/Spider_mites/Spider_mites_00066.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000121.jpg,original/Spider_mites/Spider_mites_00050.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000122.jpg,original/Spider_mites/Spider_mites_00054.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000123.jpg,original/Spider_mites/Spider_mites_00070.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000124.jpg,original/Spider_mites/Spider_mites_00081.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000125.jpg,original/Spider_mites/Spider_mites_00076.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000126.jpg,original/Spider_mites/Spider_mites_000138.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000127.jpg,original/Spider_mites/Spider_mites_00084.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000128.jpg,original/Spider_mites/Spider_mites_00086.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00013.jpg,original/Spider_mites/Spider_mites_00082.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000132.jpg,original/Spider_mites/Spider_mites_00014.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000133.jpg,original/Spider_mites/Spider_mites_00021.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000134.jpg,original/Spider_mites/Spider_mites_00099.jpg,spider mites,spider mites,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000136.jpg,original/Spider_mites/Spider_mites_00030.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_000137.jpg,original/Spider_mites/Spider_mites_00032.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00015.jpg,original/Spider_mites/Spider_mites_00068.jpg,spider mites,spider mites,hash_band_review,hamming=15,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00015.jpg,original/Spider_mites/Spider_mites_00069.jpg,spider mites,spider mites,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00016.jpg,original/Spider_mites/Spider_mites_00071.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00017.jpg,original/Spider_mites/Spider_mites_00072.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00018.jpg,original/Spider_mites/Spider_mites_00073.jpg,spider mites,spider mites,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00019.jpg,original/Spider_mites/Spider_mites_00074.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_0002.jpg,original/Spider_mites/Spider_mites_00080.jpg,spider mites,spider mites,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00020.jpg,original/Spider_mites/Spider_mites_00075.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00022.jpg,original/Spider_mites/Spider_mites_00078.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00023.jpg,original/Spider_mites/Spider_mites_00077.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00024.jpg,original/Spider_mites/Spider_mites_00083.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00025.jpg,original/Spider_mites/Spider_mites_00088.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00026.jpg,original/Spider_mites/Spider_mites_00085.jpg,spider mites,spider mites,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00027.jpg,original/Spider_mites/Spider_mites_00087.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00028.jpg,original/Spider_mites/Spider_mites_00090.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00029.jpg,original/Spider_mites/Spider_mites_00091.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_0003.jpg,original/Spider_mites/Spider_mites_00059.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00031.jpg,original/Spider_mites/Spider_mites_00092.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00033.jpg,original/Spider_mites/Spider_mites_00089.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00034.jpg,original/Spider_mites/Spider_mites_00093.jpg,spider mites,spider mites,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00035.jpg,original/Spider_mites/Spider_mites_00094.jpg,spider mites,spider mites,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00036.jpg,original/Spider_mites/Spider_mites_00095.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00037.jpg,original/Spider_mites/Spider_mites_00096.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00038.jpg,original/Spider_mites/Spider_mites_00042.jpg,spider mites,spider mites,sscd_individual,cos=0.875,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00038.jpg,original/Spider_mites/Spider_mites_00097.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_0004.jpg,original/Spider_mites/Spider_mites_00060.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00042.jpg,original/Spider_mites/Spider_mites_00097.jpg,spider mites,spider mites,sscd_sample_review,cos=0.875; sampled,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00044.jpg,original/Spider_mites/Spider_mites_00098.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_0005.jpg,original/Spider_mites/Spider_mites_00061.jpg,spider mites,spider mites,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_0006.jpg,original/Spider_mites/Spider_mites_00062.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00063.jpg,original/Spider_mites/Spider_mites_0007.jpg,spider mites,spider mites,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00064.jpg,original/Spider_mites/Spider_mites_0008.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00065.jpg,original/Spider_mites/Spider_mites_0009.jpg,spider mites,spider mites,sscd_bin_rule,cos=1.000; s*=0.90,near-duplicate,first-pass review,2026-09-29
+sri_lankan,original/Spider_mites/Spider_mites_00068.jpg,original/Spider_mites/Spider_mites_00069.jpg,spider mites,spider mites,hash_band_review,hamming=15,near-duplicate,first-pass review,2026-09-29
+tea_leaf_disease,gray_blight/20211228_133013(0).jpg,gray_blight/20211228_133013.jpg,gray blight,gray blight,hash_band_review,hamming=9,near-duplicate,first-pass review,2026-09-29
+tea_leaf_disease,gray_blight/20211228_140946(0).jpg,gray_blight/20211228_140946.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.984; s*=0.95,near-duplicate,first-pass review,2026-09-29
+tea_leaf_disease,healthy/20220101_100806.jpg,healthy/20220101_102550.jpg,healthy,healthy,human_second_review,cos=0.767; blind consensus,near-duplicate,Aliyu Tetengi Ibrahim; Ibrahim Hayatu Hassan; Vijayakanthan Ganesalingam,2026-10-03
+tea_leaf_disease,healthy/20220101_102041.jpg,healthy/20220101_103939.jpg,healthy,healthy,human_second_review,cos=0.804; blind consensus,near-duplicate,Aliyu Tetengi Ibrahim; Ibrahim Hayatu Hassan; Vijayakanthan Ganesalingam,2026-10-03
+tea_leaf_disease,red_spot/20211225_223855.jpg,red_spot/20211225_225928.jpg,red spot,red spot,sscd_sample_review,cos=0.802; sampled,near-duplicate,first-pass review,2026-09-29
+tea_leaf_disease,red_spot/20211225_225232.jpg,red_spot/20211225_225415.jpg,red spot,red spot,hash_band_review,hamming=23,near-duplicate,first-pass review,2026-09-29
+tea_leaf_disease,red_spot/20211225_231920.jpg,red_spot/20211225_231934.jpg,red spot,red spot,sscd_sample_review,cos=0.929; sampled,near-duplicate,first-pass review,2026-09-29
+tea_leaf_disease,red_spot/20211227_161556.jpg,red_spot/20211227_161557.jpg,red spot,red spot,hash_band_review,hamming=12,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00087.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00088.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.848,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00091.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00092.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.802,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00095.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00096.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.875; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00098.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00099.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.906; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00098.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00100.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.826,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00099.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00100.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.866; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00101.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00102.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.950; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00101.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00103.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.842,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00101.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00104.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.750,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00101.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00105.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.768,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00102.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00103.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.854; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00102.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00104.jpg,algal leaf spot,algal leaf spot,sscd_sample_review,cos=0.760; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00102.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00105.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.767,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00104.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00105.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.939; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00107.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00109.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.875; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00107.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00111.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.888; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00109.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00111.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.870; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00109.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00114.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.781,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00109.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00115.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.764,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00111.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00114.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.753,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00114.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00115.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.906; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00117.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00118.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.775,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00124.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00125.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.845,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00124.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00126.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.892; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00125.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00126.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.898; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00127.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00128.jpg,algal leaf spot,algal leaf spot,sscd_sample_review,cos=0.814; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00129.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00130.jpg,algal leaf spot,algal leaf spot,sscd_sample_review,cos=0.846; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00132.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00133.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.918; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00132.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00134.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.919; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00133.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00134.jpg,algal leaf spot,algal leaf spot,hash_band_review,hamming=22,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00135.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00136.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.973; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00135.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00137.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.967; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00136.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00137.jpg,algal leaf spot,algal leaf spot,hash_band_review,hamming=14,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00138.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00139.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.949; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00144.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00145.jpg,algal leaf spot,algal leaf spot,hash_band_review,hamming=9,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00158.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00159.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.856; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00160.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00161.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.864; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00167.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00169.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.772,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00170.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00171.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.800,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00172.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00173.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.877; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00177.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00178.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.766,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00189.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00190.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.895; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00191.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00192.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.774,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00203.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00204.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.898; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00306.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00307.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.761,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00391.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00392.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.862; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00403.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00404.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.835,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00405.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00406.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.862; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00412.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00413.jpg,algal leaf spot,algal leaf spot,sscd_bin_rule,cos=0.894; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,1. Tea algal leaf spot/tea_algal_leaf_spot_00416.jpg,1. Tea algal leaf spot/tea_algal_leaf_spot_00417.jpg,algal leaf spot,algal leaf spot,sscd_individual,cos=0.824,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00052.jpg,2. Brown Blight/brown_blight_00054.jpg,brown blight,brown blight,sscd_sample_review,cos=0.789; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00063.jpg,2. Brown Blight/brown_blight_00064.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.959; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00067.jpg,2. Brown Blight/brown_blight_00068.jpg,brown blight,brown blight,hash_band_review,hamming=21,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00069.jpg,2. Brown Blight/brown_blight_00070.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.884; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00072.jpg,2. Brown Blight/brown_blight_00073.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.907; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00072.jpg,2. Brown Blight/brown_blight_00074.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.894; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00072.jpg,2. Brown Blight/brown_blight_00075.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.851; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00072.jpg,2. Brown Blight/brown_blight_00076.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.861; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00073.jpg,2. Brown Blight/brown_blight_00074.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.917; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00073.jpg,2. Brown Blight/brown_blight_00075.jpg,brown blight,brown blight,sscd_individual,cos=0.841,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00073.jpg,2. Brown Blight/brown_blight_00076.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.851; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00074.jpg,2. Brown Blight/brown_blight_00075.jpg,brown blight,brown blight,sscd_individual,cos=0.836,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00074.jpg,2. Brown Blight/brown_blight_00076.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.864; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00075.jpg,2. Brown Blight/brown_blight_00076.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.923; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00077.jpg,2. Brown Blight/brown_blight_00078.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.878; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00077.jpg,2. Brown Blight/brown_blight_00079.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.894; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00078.jpg,2. Brown Blight/brown_blight_00079.jpg,brown blight,brown blight,hash_band_review,hamming=17,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00080.jpg,2. Brown Blight/brown_blight_00081.jpg,brown blight,brown blight,sscd_individual,cos=0.815,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00085.jpg,2. Brown Blight/brown_blight_00087.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.880; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00088.jpg,2. Brown Blight/brown_blight_00089.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.929; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00088.jpg,2. Brown Blight/brown_blight_00090.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.913; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00089.jpg,2. Brown Blight/brown_blight_00090.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.911; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00091.jpg,2. Brown Blight/brown_blight_00092.jpg,brown blight,brown blight,hash_band_review,hamming=12,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00093.jpg,2. Brown Blight/brown_blight_00098.jpg,brown blight,brown blight,sscd_sample_review,cos=0.836; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00093.jpg,2. Brown Blight/brown_blight_00099.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.850; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00094.jpg,2. Brown Blight/brown_blight_00095.jpg,brown blight,brown blight,hash_band_review,hamming=11,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00096.jpg,2. Brown Blight/brown_blight_00097.jpg,brown blight,brown blight,hash_band_review,hamming=17,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00098.jpg,2. Brown Blight/brown_blight_00099.jpg,brown blight,brown blight,hash_band_review,hamming=10,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00101.jpg,2. Brown Blight/brown_blight_00102.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.932; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00103.jpg,2. Brown Blight/brown_blight_00104.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.924; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00108.jpg,2. Brown Blight/brown_blight_00109.jpg,brown blight,brown blight,hash_band_review,hamming=19,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00110.jpg,2. Brown Blight/brown_blight_00112.jpg,brown blight,brown blight,sscd_individual,cos=0.841,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00117.jpg,2. Brown Blight/brown_blight_00118.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.916; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00117.jpg,2. Brown Blight/brown_blight_00119.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.930; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00118.jpg,2. Brown Blight/brown_blight_00119.jpg,brown blight,brown blight,hash_band_review,hamming=10,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00121.jpg,2. Brown Blight/brown_blight_00122.jpg,brown blight,brown blight,hash_band_review,hamming=21,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00124.jpg,2. Brown Blight/brown_blight_00125.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.943; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00133.jpg,2. Brown Blight/brown_blight_00135.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.870; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00136.jpg,2. Brown Blight/brown_blight_00137.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.925; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00156.jpg,2. Brown Blight/brown_blight_00158.jpg,brown blight,brown blight,sscd_individual,cos=0.849,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00164.jpg,2. Brown Blight/brown_blight_00165.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.912; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00168.jpg,2. Brown Blight/brown_blight_00170.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.966; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00174.jpg,2. Brown Blight/brown_blight_00175.jpg,brown blight,brown blight,sscd_individual,cos=0.751,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00176.jpg,2. Brown Blight/brown_blight_00177.jpg,brown blight,brown blight,sscd_individual,cos=0.837,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00180.jpg,2. Brown Blight/brown_blight_00181.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.879; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00195.jpg,2. Brown Blight/brown_blight_00198.jpg,brown blight,brown blight,sscd_individual,cos=0.828,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00196.jpg,2. Brown Blight/brown_blight_00197.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.943; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00199.jpg,2. Brown Blight/brown_blight_00200.jpg,brown blight,brown blight,sscd_individual,cos=0.796,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00201.jpg,2. Brown Blight/brown_blight_00202.jpg,brown blight,brown blight,hash_band_review,hamming=19,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00212.jpg,2. Brown Blight/brown_blight_00213.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.887; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00214.jpg,2. Brown Blight/brown_blight_00216.jpg,brown blight,brown blight,sscd_sample_review,cos=0.819; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00228.jpg,2. Brown Blight/brown_blight_00229.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.921; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00230.jpg,2. Brown Blight/brown_blight_00231.jpg,brown blight,brown blight,sscd_individual,cos=0.760,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00232.jpg,2. Brown Blight/brown_blight_00233.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.864; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00236.jpg,2. Brown Blight/brown_blight_00238.jpg,brown blight,brown blight,sscd_individual,cos=0.770,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00251.jpg,2. Brown Blight/brown_blight_00252.jpg,brown blight,brown blight,sscd_individual,cos=0.832,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00253.jpg,2. Brown Blight/brown_blight_00254.jpg,brown blight,brown blight,hash_band_review,hamming=17,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00255.jpg,2. Brown Blight/brown_blight_00256.jpg,brown blight,brown blight,sscd_individual,cos=0.819,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00255.jpg,2. Brown Blight/brown_blight_00257.jpg,brown blight,brown blight,sscd_individual,cos=0.807,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00258.jpg,2. Brown Blight/brown_blight_00259.jpg,brown blight,brown blight,sscd_individual,cos=0.759,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00264.jpg,2. Brown Blight/brown_blight_00266.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.869; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00268.jpg,2. Brown Blight/brown_blight_00269.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.882; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00270.jpg,2. Brown Blight/brown_blight_00271.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.948; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00274.jpg,2. Brown Blight/brown_blight_00275.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.863; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00281.jpg,2. Brown Blight/brown_blight_00282.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.922; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00284.jpg,2. Brown Blight/brown_blight_00285.jpg,brown blight,brown blight,hash_band_review,hamming=20,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00286.jpg,2. Brown Blight/brown_blight_00287.jpg,brown blight,brown blight,sscd_individual,cos=0.815,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00288.jpg,2. Brown Blight/brown_blight_00289.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.954; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00293.jpg,2. Brown Blight/brown_blight_00295.jpg,brown blight,brown blight,sscd_sample_review,cos=0.791; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00309.jpg,2. Brown Blight/brown_blight_00310.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.895; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00320.jpg,2. Brown Blight/brown_blight_00321.jpg,brown blight,brown blight,sscd_individual,cos=0.835,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00334.jpg,2. Brown Blight/brown_blight_00337.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.927; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00375.jpg,2. Brown Blight/brown_blight_00376.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.863; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00472.jpg,2. Brown Blight/brown_blight_00473.jpg,brown blight,brown blight,hash_band_review,hamming=13,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00477.jpg,2. Brown Blight/brown_blight_00478.jpg,brown blight,brown blight,sscd_individual,cos=0.847,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00479.jpg,2. Brown Blight/brown_blight_00480.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.857; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00485.jpg,2. Brown Blight/brown_blight_00486.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.854; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00487.jpg,2. Brown Blight/brown_blight_00488.jpg,brown blight,brown blight,sscd_individual,cos=0.843,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00489.jpg,2. Brown Blight/brown_blight_00490.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.861; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00491.jpg,2. Brown Blight/brown_blight_00492.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.856; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00493.jpg,2. Brown Blight/brown_blight_00494.jpg,brown blight,brown blight,sscd_individual,cos=0.789,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00495.jpg,2. Brown Blight/brown_blight_00496.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.888; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00497.jpg,2. Brown Blight/brown_blight_00498.jpg,brown blight,brown blight,sscd_individual,cos=0.771,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00501.jpg,2. Brown Blight/brown_blight_00502.jpg,brown blight,brown blight,sscd_individual,cos=0.798,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00503.jpg,2. Brown Blight/brown_blight_00504.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.864; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,2. Brown Blight/brown_blight_00505.jpg,2. Brown Blight/brown_blight_00506.jpg,brown blight,brown blight,sscd_bin_rule,cos=0.856; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00163.jpg,3. Gray Blight/gray_blight_00164.jpg,gray blight,gray blight,sscd_individual,cos=0.805,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00171.jpg,3. Gray Blight/gray_blight_00172.jpg,gray blight,gray blight,sscd_individual,cos=0.805,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00182.jpg,3. Gray Blight/gray_blight_00184.jpg,gray blight,gray blight,sscd_individual,cos=0.845,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00191.jpg,3. Gray Blight/gray_blight_00192.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.870; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00203.jpg,3. Gray Blight/gray_blight_00204.jpg,gray blight,gray blight,sscd_individual,cos=0.818,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00206.jpg,3. Gray Blight/gray_blight_00207.jpg,gray blight,gray blight,sscd_individual,cos=0.763,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00214.jpg,3. Gray Blight/gray_blight_00215.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.909; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00225.jpg,3. Gray Blight/gray_blight_00226.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.874; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00227.jpg,3. Gray Blight/gray_blight_00228.jpg,gray blight,gray blight,sscd_individual,cos=0.769,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00240.jpg,3. Gray Blight/gray_blight_00241.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.918; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00242.jpg,3. Gray Blight/gray_blight_00243.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.908; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00244.jpg,3. Gray Blight/gray_blight_00245.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.894; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00246.jpg,3. Gray Blight/gray_blight_00247.jpg,gray blight,gray blight,hash_band_review,hamming=17,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00250.jpg,3. Gray Blight/gray_blight_00252.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.871; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00255.jpg,3. Gray Blight/gray_blight_00257.jpg,gray blight,gray blight,hash_band_review,hamming=22,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00255.jpg,3. Gray Blight/gray_blight_00259.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.927; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00257.jpg,3. Gray Blight/gray_blight_00259.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.933; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00263.jpg,3. Gray Blight/gray_blight_00264.jpg,gray blight,gray blight,sscd_individual,cos=0.764,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00266.jpg,3. Gray Blight/gray_blight_00267.jpg,gray blight,gray blight,sscd_individual,cos=0.769,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00267.jpg,3. Gray Blight/gray_blight_00268.jpg,gray blight,gray blight,sscd_individual,cos=0.754,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00268.jpg,3. Gray Blight/gray_blight_00269.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.869; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00268.jpg,3. Gray Blight/gray_blight_00270.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.853; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00269.jpg,3. Gray Blight/gray_blight_00270.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.930; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00271.jpg,3. Gray Blight/gray_blight_00272.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.893; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00271.jpg,3. Gray Blight/gray_blight_00273.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.884; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00272.jpg,3. Gray Blight/gray_blight_00273.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.953; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00274.jpg,3. Gray Blight/gray_blight_00275.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.940; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00276.jpg,3. Gray Blight/gray_blight_00277.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.860; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00278.jpg,3. Gray Blight/gray_blight_00279.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.907; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00280.jpg,3. Gray Blight/gray_blight_00281.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.935; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00282.jpg,3. Gray Blight/gray_blight_00283.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.874; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00284.jpg,3. Gray Blight/gray_blight_00285.jpg,gray blight,gray blight,sscd_individual,cos=0.751,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00287.jpg,3. Gray Blight/gray_blight_00288.jpg,gray blight,gray blight,sscd_individual,cos=0.795,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00289.jpg,3. Gray Blight/gray_blight_00290.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.874; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00291.jpg,3. Gray Blight/gray_blight_00292.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.893; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00293.jpg,3. Gray Blight/gray_blight_00294.jpg,gray blight,gray blight,hash_band_review,hamming=19,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00295.jpg,3. Gray Blight/gray_blight_00296.jpg,gray blight,gray blight,hash_band_review,hamming=14,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00297.jpg,3. Gray Blight/gray_blight_00298.jpg,gray blight,gray blight,hash_band_review,hamming=14,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00299.jpg,3. Gray Blight/gray_blight_00300.jpg,gray blight,gray blight,sscd_individual,cos=0.830,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00302.jpg,3. Gray Blight/gray_blight_00303.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.913; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00302.jpg,3. Gray Blight/gray_blight_00304.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.892; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00302.jpg,3. Gray Blight/gray_blight_00305.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.880; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00303.jpg,3. Gray Blight/gray_blight_00304.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.932; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00303.jpg,3. Gray Blight/gray_blight_00305.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.919; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00304.jpg,3. Gray Blight/gray_blight_00305.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.927; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00309.jpg,3. Gray Blight/gray_blight_00310.jpg,gray blight,gray blight,sscd_individual,cos=0.763,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00311.jpg,3. Gray Blight/gray_blight_00313.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.958; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00314.jpg,3. Gray Blight/gray_blight_00315.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.918; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00314.jpg,3. Gray Blight/gray_blight_00316.jpg,gray blight,gray blight,sscd_individual,cos=0.831,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00315.jpg,3. Gray Blight/gray_blight_00316.jpg,gray blight,gray blight,sscd_sample_review,cos=0.847; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00318.jpg,3. Gray Blight/gray_blight_00319.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.956; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00321.jpg,3. Gray Blight/gray_blight_00322.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.908; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00328.jpg,3. Gray Blight/gray_blight_00329.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.943; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00358.jpg,3. Gray Blight/gray_blight_00359.jpg,gray blight,gray blight,sscd_individual,cos=0.783,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00360.jpg,3. Gray Blight/gray_blight_00361.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.978; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00363.jpg,3. Gray Blight/gray_blight_00364.jpg,gray blight,gray blight,hash_band_review,hamming=6,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00370.jpg,3. Gray Blight/gray_blight_00371.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.868; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00373.jpg,3. Gray Blight/gray_blight_00374.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.970; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00379.jpg,3. Gray Blight/gray_blight_00380.jpg,gray blight,gray blight,sscd_individual,cos=0.838,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00382.jpg,3. Gray Blight/gray_blight_00385.jpg,gray blight,gray blight,sscd_individual,cos=0.759,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00398.jpg,3. Gray Blight/gray_blight_00399.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.910; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00411.jpg,3. Gray Blight/gray_blight_00412.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.857; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00413.jpg,3. Gray Blight/gray_blight_00414.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.919; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00433.jpg,3. Gray Blight/gray_blight_00436.jpg,gray blight,gray blight,sscd_individual,cos=0.790,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00434.jpg,3. Gray Blight/gray_blight_00435.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.937; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00452.jpg,3. Gray Blight/gray_blight_00454.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.890; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00493.jpg,3. Gray Blight/gray_blight_00494.jpg,gray blight,gray blight,hash_band_review,hamming=0,duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00863.jpg,3. Gray Blight/gray_blight_00864.jpg,gray blight,gray blight,sscd_individual,cos=0.809,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00866.jpg,3. Gray Blight/gray_blight_00868.jpg,gray blight,gray blight,sscd_individual,cos=0.771,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00873.jpg,3. Gray Blight/gray_blight_00874.jpg,gray blight,gray blight,sscd_individual,cos=0.827,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00880.jpg,3. Gray Blight/gray_blight_00881.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.870; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00889.jpg,3. Gray Blight/gray_blight_00890.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.867; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00945.jpg,3. Gray Blight/gray_blight_00946.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.862; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00951.jpg,3. Gray Blight/gray_blight_00952.jpg,gray blight,gray blight,sscd_individual,cos=0.805,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00953.jpg,3. Gray Blight/gray_blight_00954.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.865; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00955.jpg,3. Gray Blight/gray_blight_00956.jpg,gray blight,gray blight,sscd_individual,cos=0.804,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00957.jpg,3. Gray Blight/gray_blight_00958.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.897; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00965.jpg,3. Gray Blight/gray_blight_00966.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.915; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00967.jpg,3. Gray Blight/gray_blight_00968.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.863; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00969.jpg,3. Gray Blight/gray_blight_00970.jpg,gray blight,gray blight,sscd_individual,cos=0.780,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00969.jpg,3. Gray Blight/gray_blight_00971.jpg,gray blight,gray blight,sscd_individual,cos=0.785,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00970.jpg,3. Gray Blight/gray_blight_00971.jpg,gray blight,gray blight,hash_band_review,hamming=18,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00978.jpg,3. Gray Blight/gray_blight_00979.jpg,gray blight,gray blight,sscd_bin_rule,cos=0.898; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,3. Gray Blight/gray_blight_00980.jpg,3. Gray Blight/gray_blight_00981.jpg,gray blight,gray blight,sscd_individual,cos=0.765,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00004.jpg,4. Helopeltis/helopeltis_00005.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.945; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00018.jpg,4. Helopeltis/helopeltis_00019.jpg,helopeltis,helopeltis,sscd_individual,cos=0.778,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00032.jpg,4. Helopeltis/helopeltis_00034.jpg,helopeltis,helopeltis,sscd_individual,cos=0.797,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00040.jpg,4. Helopeltis/helopeltis_00043.jpg,helopeltis,helopeltis,sscd_individual,cos=0.846,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00041.jpg,4. Helopeltis/helopeltis_00042.jpg,helopeltis,helopeltis,sscd_individual,cos=0.825,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00041.jpg,4. Helopeltis/helopeltis_00069.jpg,helopeltis,helopeltis,sscd_individual,cos=0.779,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00041.jpg,4. Helopeltis/helopeltis_00072.jpg,helopeltis,helopeltis,sscd_individual,cos=0.758,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00054.jpg,4. Helopeltis/helopeltis_00055.jpg,helopeltis,helopeltis,human_second_review,cos=0.764; blind third_reviewer,near-duplicate,Aliyu Tetengi Ibrahim; Ibrahim Hayatu Hassan; Vijayakanthan Ganesalingam,2026-10-03
+tealeafbd,4. Helopeltis/helopeltis_00057.jpg,4. Helopeltis/helopeltis_00065.jpg,helopeltis,helopeltis,sscd_individual,cos=0.751,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00057.jpg,4. Helopeltis/helopeltis_00067.jpg,helopeltis,helopeltis,sscd_individual,cos=0.761,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00065.jpg,4. Helopeltis/helopeltis_00067.jpg,helopeltis,helopeltis,sscd_individual,cos=0.836,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00068.jpg,4. Helopeltis/helopeltis_00070.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.868; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00069.jpg,4. Helopeltis/helopeltis_00071.jpg,helopeltis,helopeltis,sscd_individual,cos=0.792,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00069.jpg,4. Helopeltis/helopeltis_00072.jpg,helopeltis,helopeltis,sscd_individual,cos=0.781,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00071.jpg,4. Helopeltis/helopeltis_00072.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.906; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00116.jpg,4. Helopeltis/helopeltis_00117.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.869; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00123.jpg,4. Helopeltis/helopeltis_00124.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.873; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00129.jpg,4. Helopeltis/helopeltis_00131.jpg,helopeltis,helopeltis,sscd_individual,cos=0.797,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00135.jpg,4. Helopeltis/helopeltis_00136.jpg,helopeltis,helopeltis,hash_band_review,hamming=23,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00137.jpg,4. Helopeltis/helopeltis_00138.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.965; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00141.jpg,4. Helopeltis/helopeltis_00142.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.865; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00143.jpg,4. Helopeltis/helopeltis_00144.jpg,helopeltis,helopeltis,hash_band_review,hamming=16,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00146.jpg,4. Helopeltis/helopeltis_00147.jpg,helopeltis,helopeltis,human_second_review,cos=0.781; blind third_reviewer,near-duplicate,Aliyu Tetengi Ibrahim; Ibrahim Hayatu Hassan; Vijayakanthan Ganesalingam,2026-10-03
+tealeafbd,4. Helopeltis/helopeltis_00150.jpg,4. Helopeltis/helopeltis_00151.jpg,helopeltis,helopeltis,hash_band_review,hamming=21,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00155.jpg,4. Helopeltis/helopeltis_00156.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.942; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00163.jpg,4. Helopeltis/helopeltis_00164.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.860; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00170.jpg,4. Helopeltis/helopeltis_00171.jpg,helopeltis,helopeltis,sscd_sample_review,cos=0.847; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00178.jpg,4. Helopeltis/helopeltis_00179.jpg,helopeltis,helopeltis,hash_band_review,hamming=15,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00180.jpg,4. Helopeltis/helopeltis_00181.jpg,helopeltis,helopeltis,sscd_individual,cos=0.802,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00192.jpg,4. Helopeltis/helopeltis_00193.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.865; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00194.jpg,4. Helopeltis/helopeltis_00195.jpg,helopeltis,helopeltis,sscd_individual,cos=0.782,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00199.jpg,4. Helopeltis/helopeltis_00201.jpg,helopeltis,helopeltis,sscd_individual,cos=0.802,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00206.jpg,4. Helopeltis/helopeltis_00208.jpg,helopeltis,helopeltis,sscd_individual,cos=0.824,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00210.jpg,4. Helopeltis/helopeltis_00211.jpg,helopeltis,helopeltis,hash_band_review,hamming=17,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00214.jpg,4. Helopeltis/helopeltis_00217.jpg,helopeltis,helopeltis,sscd_individual,cos=0.823,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00225.jpg,4. Helopeltis/helopeltis_00226.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.885; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00225.jpg,4. Helopeltis/helopeltis_00227.jpg,helopeltis,helopeltis,sscd_individual,cos=0.765,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00226.jpg,4. Helopeltis/helopeltis_00227.jpg,helopeltis,helopeltis,sscd_individual,cos=0.769,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00228.jpg,4. Helopeltis/helopeltis_00229.jpg,helopeltis,helopeltis,sscd_individual,cos=0.768,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00232.jpg,4. Helopeltis/helopeltis_00233.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.946; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00235.jpg,4. Helopeltis/helopeltis_00236.jpg,helopeltis,helopeltis,sscd_individual,cos=0.766,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00237.jpg,4. Helopeltis/helopeltis_00238.jpg,helopeltis,helopeltis,sscd_individual,cos=0.800,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00240.jpg,4. Helopeltis/helopeltis_00241.jpg,helopeltis,helopeltis,sscd_individual,cos=0.771,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00241.jpg,4. Helopeltis/helopeltis_00243.jpg,helopeltis,helopeltis,sscd_sample_review,cos=0.769; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00245.jpg,4. Helopeltis/helopeltis_00247.jpg,helopeltis,helopeltis,sscd_individual,cos=0.758,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00248.jpg,4. Helopeltis/helopeltis_00249.jpg,helopeltis,helopeltis,sscd_sample_review,cos=0.755; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00249.jpg,4. Helopeltis/helopeltis_00251.jpg,helopeltis,helopeltis,sscd_individual,cos=0.841,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00263.jpg,4. Helopeltis/helopeltis_00264.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.950; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00274.jpg,4. Helopeltis/helopeltis_00275.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.923; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00282.jpg,4. Helopeltis/helopeltis_00284.jpg,helopeltis,helopeltis,sscd_individual,cos=0.818,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00283.jpg,4. Helopeltis/helopeltis_00287.jpg,helopeltis,helopeltis,sscd_sample_review,cos=0.768; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00290.jpg,4. Helopeltis/helopeltis_00291.jpg,helopeltis,helopeltis,hash_band_review,hamming=18,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00295.jpg,4. Helopeltis/helopeltis_00296.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.896; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00309.jpg,4. Helopeltis/helopeltis_00310.jpg,helopeltis,helopeltis,sscd_individual,cos=0.831,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00312.jpg,4. Helopeltis/helopeltis_00313.jpg,helopeltis,helopeltis,human_second_review,cos=0.765; blind third_reviewer,near-duplicate,Aliyu Tetengi Ibrahim; Ibrahim Hayatu Hassan; Vijayakanthan Ganesalingam,2026-10-03
+tealeafbd,4. Helopeltis/helopeltis_00346.jpg,4. Helopeltis/helopeltis_00347.jpg,helopeltis,helopeltis,sscd_individual,cos=0.814,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00352.jpg,4. Helopeltis/helopeltis_00353.jpg,helopeltis,helopeltis,sscd_sample_review,cos=0.792; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00354.jpg,6. Green mirid bug/green_mirid_bug_00776.jpg,helopeltis,green mirid bug,sscd_individual,cos=0.755,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00355.jpg,4. Helopeltis/helopeltis_00356.jpg,helopeltis,helopeltis,sscd_individual,cos=0.783,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00358.jpg,4. Helopeltis/helopeltis_00359.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.869; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00360.jpg,4. Helopeltis/helopeltis_00362.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.866; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00365.jpg,4. Helopeltis/helopeltis_00366.jpg,helopeltis,helopeltis,hash_band_review,hamming=15,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00368.jpg,4. Helopeltis/helopeltis_00369.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.893; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00374.jpg,4. Helopeltis/helopeltis_00375.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.867; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00376.jpg,4. Helopeltis/helopeltis_00377.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.879; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00376.jpg,4. Helopeltis/helopeltis_00378.jpg,helopeltis,helopeltis,sscd_individual,cos=0.801,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00378.jpg,4. Helopeltis/helopeltis_00379.jpg,helopeltis,helopeltis,sscd_individual,cos=0.839,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00382.jpg,4. Helopeltis/helopeltis_00383.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.854; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00391.jpg,4. Helopeltis/helopeltis_00392.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.890; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00393.jpg,4. Helopeltis/helopeltis_00394.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.885; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00393.jpg,4. Helopeltis/helopeltis_00395.jpg,helopeltis,helopeltis,sscd_individual,cos=0.809,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00394.jpg,4. Helopeltis/helopeltis_00395.jpg,helopeltis,helopeltis,sscd_individual,cos=0.766,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00397.jpg,4. Helopeltis/helopeltis_00398.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.854; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00399.jpg,4. Helopeltis/helopeltis_00400.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.882; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00406.jpg,4. Helopeltis/helopeltis_00407.jpg,helopeltis,helopeltis,sscd_individual,cos=0.820,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00410.jpg,4. Helopeltis/helopeltis_00411.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.919; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00414.jpg,4. Helopeltis/helopeltis_00415.jpg,helopeltis,helopeltis,sscd_individual,cos=0.794,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00416.jpg,4. Helopeltis/helopeltis_00417.jpg,helopeltis,helopeltis,sscd_individual,cos=0.845,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00418.jpg,4. Helopeltis/helopeltis_00419.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.863; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00420.jpg,4. Helopeltis/helopeltis_00422.jpg,helopeltis,helopeltis,sscd_individual,cos=0.766,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00424.jpg,4. Helopeltis/helopeltis_00425.jpg,helopeltis,helopeltis,sscd_sample_review,cos=0.823; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00427.jpg,4. Helopeltis/helopeltis_00428.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.902; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00429.jpg,4. Helopeltis/helopeltis_00430.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.929; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00433.jpg,4. Helopeltis/helopeltis_00434.jpg,helopeltis,helopeltis,sscd_individual,cos=0.846,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00435.jpg,4. Helopeltis/helopeltis_00438.jpg,helopeltis,helopeltis,sscd_individual,cos=0.850,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00436.jpg,4. Helopeltis/helopeltis_00437.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.864; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00451.jpg,4. Helopeltis/helopeltis_00452.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.864; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00453.jpg,4. Helopeltis/helopeltis_00455.jpg,helopeltis,helopeltis,sscd_individual,cos=0.827,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00456.jpg,4. Helopeltis/helopeltis_00457.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.861; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00458.jpg,4. Helopeltis/helopeltis_00459.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.919; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00460.jpg,4. Helopeltis/helopeltis_00461.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.918; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00462.jpg,4. Helopeltis/helopeltis_00463.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.884; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00470.jpg,4. Helopeltis/helopeltis_00474.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.866; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00472.jpg,4. Helopeltis/helopeltis_00473.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.854; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00475.jpg,4. Helopeltis/helopeltis_00476.jpg,helopeltis,helopeltis,sscd_individual,cos=0.826,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00479.jpg,4. Helopeltis/helopeltis_00480.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.856; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00481.jpg,4. Helopeltis/helopeltis_00482.jpg,helopeltis,helopeltis,sscd_individual,cos=0.842,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00485.jpg,4. Helopeltis/helopeltis_00486.jpg,helopeltis,helopeltis,sscd_individual,cos=0.768,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00489.jpg,4. Helopeltis/helopeltis_00490.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.895; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00495.jpg,4. Helopeltis/helopeltis_00496.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.884; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00495.jpg,4. Helopeltis/helopeltis_00497.jpg,helopeltis,helopeltis,sscd_individual,cos=0.769,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00495.jpg,4. Helopeltis/helopeltis_00498.jpg,helopeltis,helopeltis,sscd_individual,cos=0.768,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00496.jpg,4. Helopeltis/helopeltis_00498.jpg,helopeltis,helopeltis,sscd_individual,cos=0.759,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00497.jpg,4. Helopeltis/helopeltis_00498.jpg,helopeltis,helopeltis,sscd_bin_rule,cos=0.877; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,4. Helopeltis/helopeltis_00547.jpg,4. Helopeltis/helopeltis_00548.jpg,helopeltis,helopeltis,hash_band_review,hamming=10,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00021.jpg,5. Red spider/red_spider_00022.jpg,red spider,red spider,sscd_bin_rule,cos=0.912; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00069.jpg,5. Red spider/red_spider_00071.jpg,red spider,red spider,sscd_individual,cos=0.759,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00075.jpg,5. Red spider/red_spider_00076.jpg,red spider,red spider,sscd_bin_rule,cos=0.873; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00075.jpg,5. Red spider/red_spider_00077.jpg,red spider,red spider,sscd_bin_rule,cos=0.887; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00076.jpg,5. Red spider/red_spider_00077.jpg,red spider,red spider,hash_band_review,hamming=18,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00085.jpg,5. Red spider/red_spider_00086.jpg,red spider,red spider,sscd_bin_rule,cos=0.881; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00087.jpg,5. Red spider/red_spider_00088.jpg,red spider,red spider,sscd_bin_rule,cos=0.852; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00094.jpg,5. Red spider/red_spider_00095.jpg,red spider,red spider,hash_band_review,hamming=14,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00101.jpg,5. Red spider/red_spider_00102.jpg,red spider,red spider,hash_band_review,hamming=15,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00103.jpg,5. Red spider/red_spider_00104.jpg,red spider,red spider,sscd_bin_rule,cos=0.889; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00103.jpg,5. Red spider/red_spider_00105.jpg,red spider,red spider,sscd_bin_rule,cos=0.910; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00104.jpg,5. Red spider/red_spider_00105.jpg,red spider,red spider,sscd_bin_rule,cos=0.903; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00108.jpg,5. Red spider/red_spider_00109.jpg,red spider,red spider,sscd_individual,cos=0.812,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00118.jpg,5. Red spider/red_spider_00119.jpg,red spider,red spider,sscd_individual,cos=0.802,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00122.jpg,5. Red spider/red_spider_00123.jpg,red spider,red spider,sscd_bin_rule,cos=0.937; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00122.jpg,5. Red spider/red_spider_00124.jpg,red spider,red spider,sscd_bin_rule,cos=0.908; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00123.jpg,5. Red spider/red_spider_00124.jpg,red spider,red spider,sscd_bin_rule,cos=0.895; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00126.jpg,5. Red spider/red_spider_00127.jpg,red spider,red spider,sscd_bin_rule,cos=0.935; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00129.jpg,5. Red spider/red_spider_00130.jpg,red spider,red spider,hash_band_review,hamming=12,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00131.jpg,5. Red spider/red_spider_00132.jpg,red spider,red spider,sscd_bin_rule,cos=0.949; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00138.jpg,5. Red spider/red_spider_00139.jpg,red spider,red spider,sscd_individual,cos=0.818,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00179.jpg,5. Red spider/red_spider_00180.jpg,red spider,red spider,sscd_individual,cos=0.809,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00179.jpg,5. Red spider/red_spider_00181.jpg,red spider,red spider,sscd_individual,cos=0.774,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00183.jpg,5. Red spider/red_spider_00187.jpg,red spider,red spider,sscd_individual,cos=0.806,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00192.jpg,5. Red spider/red_spider_00194.jpg,red spider,red spider,sscd_bin_rule,cos=0.942; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00198.jpg,5. Red spider/red_spider_00199.jpg,red spider,red spider,sscd_bin_rule,cos=0.972; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00212.jpg,5. Red spider/red_spider_00213.jpg,red spider,red spider,sscd_individual,cos=0.764,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00221.jpg,5. Red spider/red_spider_00222.jpg,red spider,red spider,sscd_individual,cos=0.842,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00221.jpg,5. Red spider/red_spider_00223.jpg,red spider,red spider,sscd_individual,cos=0.792,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00226.jpg,5. Red spider/red_spider_00227.jpg,red spider,red spider,hash_band_review,hamming=17,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00432.jpg,5. Red spider/red_spider_00433.jpg,red spider,red spider,sscd_bin_rule,cos=0.953; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00469.jpg,5. Red spider/red_spider_00470.jpg,red spider,red spider,sscd_bin_rule,cos=0.861; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00471.jpg,5. Red spider/red_spider_00472.jpg,red spider,red spider,sscd_sample_review,cos=0.843; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00478.jpg,5. Red spider/red_spider_00479.jpg,red spider,red spider,sscd_sample_review,cos=0.806; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00480.jpg,5. Red spider/red_spider_00481.jpg,red spider,red spider,sscd_individual,cos=0.797,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00484.jpg,5. Red spider/red_spider_00485.jpg,red spider,red spider,sscd_individual,cos=0.763,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00486.jpg,5. Red spider/red_spider_00487.jpg,red spider,red spider,sscd_individual,cos=0.847,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00488.jpg,5. Red spider/red_spider_00489.jpg,red spider,red spider,sscd_bin_rule,cos=0.891; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00491.jpg,5. Red spider/red_spider_00492.jpg,red spider,red spider,sscd_bin_rule,cos=0.915; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,5. Red spider/red_spider_00495.jpg,5. Red spider/red_spider_00496.jpg,red spider,red spider,sscd_bin_rule,cos=0.876; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00033.jpg,6. Green mirid bug/green_mirid_bug_00035.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.881; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00040.jpg,6. Green mirid bug/green_mirid_bug_00043.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.798,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00085.jpg,6. Green mirid bug/green_mirid_bug_00087.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.755,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00100.jpg,6. Green mirid bug/green_mirid_bug_00102.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.766,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00117.jpg,6. Green mirid bug/green_mirid_bug_00119.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.823,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00140.jpg,6. Green mirid bug/green_mirid_bug_00142.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.766,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00145.jpg,6. Green mirid bug/green_mirid_bug_00147.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.764,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00145.jpg,6. Green mirid bug/green_mirid_bug_00148.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.764,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00146.jpg,6. Green mirid bug/green_mirid_bug_00149.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.789,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00147.jpg,6. Green mirid bug/green_mirid_bug_00148.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.789,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00150.jpg,6. Green mirid bug/green_mirid_bug_00152.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.809,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00151.jpg,6. Green mirid bug/green_mirid_bug_00153.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.805,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00155.jpg,6. Green mirid bug/green_mirid_bug_00157.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.766,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00168.jpg,6. Green mirid bug/green_mirid_bug_00170.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.803,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00180.jpg,6. Green mirid bug/green_mirid_bug_00182.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.890; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00184.jpg,6. Green mirid bug/green_mirid_bug_00189.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.847,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00186.jpg,6. Green mirid bug/green_mirid_bug_00187.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.846,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00191.jpg,6. Green mirid bug/green_mirid_bug_00193.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.895; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00205.jpg,6. Green mirid bug/green_mirid_bug_00206.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.874; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00282.jpg,6. Green mirid bug/green_mirid_bug_00284.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.832,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00343.jpg,6. Green mirid bug/green_mirid_bug_00344.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.761,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00372.jpg,6. Green mirid bug/green_mirid_bug_00373.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.861; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00385.jpg,6. Green mirid bug/green_mirid_bug_00386.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.895; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00388.jpg,6. Green mirid bug/green_mirid_bug_00389.jpg,green mirid bug,green mirid bug,hash_band_review,hamming=12,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00420.jpg,6. Green mirid bug/green_mirid_bug_00422.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.785,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00434.jpg,6. Green mirid bug/green_mirid_bug_00435.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.769,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00436.jpg,6. Green mirid bug/green_mirid_bug_00440.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.751,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00448.jpg,6. Green mirid bug/green_mirid_bug_00449.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.816,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00463.jpg,6. Green mirid bug/green_mirid_bug_00464.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.828,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00468.jpg,6. Green mirid bug/green_mirid_bug_00469.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.886; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00471.jpg,6. Green mirid bug/green_mirid_bug_00472.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.908; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00471.jpg,6. Green mirid bug/green_mirid_bug_00473.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.880; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00472.jpg,6. Green mirid bug/green_mirid_bug_00473.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.928; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00474.jpg,6. Green mirid bug/green_mirid_bug_00475.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.898; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00477.jpg,6. Green mirid bug/green_mirid_bug_00478.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.757,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00480.jpg,6. Green mirid bug/green_mirid_bug_00483.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.824,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00480.jpg,6. Green mirid bug/green_mirid_bug_00485.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.787,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00481.jpg,6. Green mirid bug/green_mirid_bug_00482.jpg,green mirid bug,green mirid bug,sscd_sample_review,cos=0.752; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00483.jpg,6. Green mirid bug/green_mirid_bug_00485.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.898; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00486.jpg,6. Green mirid bug/green_mirid_bug_00487.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.913; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00486.jpg,6. Green mirid bug/green_mirid_bug_00488.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.910; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00487.jpg,6. Green mirid bug/green_mirid_bug_00488.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.965; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00492.jpg,6. Green mirid bug/green_mirid_bug_00493.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.750,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00499.jpg,6. Green mirid bug/green_mirid_bug_00500.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.914; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00501.jpg,6. Green mirid bug/green_mirid_bug_00502.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.874; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00504.jpg,6. Green mirid bug/green_mirid_bug_00505.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.874; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00515.jpg,6. Green mirid bug/green_mirid_bug_00516.jpg,green mirid bug,green mirid bug,hash_band_review,hamming=23,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00521.jpg,6. Green mirid bug/green_mirid_bug_00522.jpg,green mirid bug,green mirid bug,hash_band_review,hamming=24,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00526.jpg,6. Green mirid bug/green_mirid_bug_00527.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.772,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00529.jpg,6. Green mirid bug/green_mirid_bug_00530.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.948; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00533.jpg,6. Green mirid bug/green_mirid_bug_00534.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.883; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00544.jpg,6. Green mirid bug/green_mirid_bug_00546.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.927; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00547.jpg,6. Green mirid bug/green_mirid_bug_00548.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.937; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00549.jpg,6. Green mirid bug/green_mirid_bug_00550.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.928; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00563.jpg,6. Green mirid bug/green_mirid_bug_00564.jpg,green mirid bug,green mirid bug,hash_band_review,hamming=19,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00566.jpg,6. Green mirid bug/green_mirid_bug_00567.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.939; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00572.jpg,6. Green mirid bug/green_mirid_bug_00573.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.773,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00580.jpg,6. Green mirid bug/green_mirid_bug_00581.jpg,green mirid bug,green mirid bug,hash_band_review,hamming=19,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00596.jpg,6. Green mirid bug/green_mirid_bug_00599.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.780,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00601.jpg,6. Green mirid bug/green_mirid_bug_00603.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.763,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00602.jpg,6. Green mirid bug/green_mirid_bug_00603.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.951; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00606.jpg,6. Green mirid bug/green_mirid_bug_00608.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.827,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00612.jpg,6. Green mirid bug/green_mirid_bug_00616.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.886; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00621.jpg,6. Green mirid bug/green_mirid_bug_00624.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.807,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00625.jpg,6. Green mirid bug/green_mirid_bug_00626.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.914; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00631.jpg,6. Green mirid bug/green_mirid_bug_00632.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.758,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00633.jpg,6. Green mirid bug/green_mirid_bug_00634.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.794,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00635.jpg,6. Green mirid bug/green_mirid_bug_00636.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.779,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00640.jpg,6. Green mirid bug/green_mirid_bug_00641.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.807,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00647.jpg,6. Green mirid bug/green_mirid_bug_00648.jpg,green mirid bug,green mirid bug,hash_band_review,hamming=18,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00649.jpg,6. Green mirid bug/green_mirid_bug_00650.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.943; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00649.jpg,6. Green mirid bug/green_mirid_bug_00651.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.940; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00650.jpg,6. Green mirid bug/green_mirid_bug_00651.jpg,green mirid bug,green mirid bug,hash_band_review,hamming=9,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00689.jpg,6. Green mirid bug/green_mirid_bug_00690.jpg,green mirid bug,green mirid bug,hash_band_review,hamming=5,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00695.jpg,6. Green mirid bug/green_mirid_bug_00696.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.794,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00695.jpg,6. Green mirid bug/green_mirid_bug_00697.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.850; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00696.jpg,6. Green mirid bug/green_mirid_bug_00697.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.804,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00718.jpg,6. Green mirid bug/green_mirid_bug_00719.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.851; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00726.jpg,6. Green mirid bug/green_mirid_bug_00727.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.758,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00731.jpg,6. Green mirid bug/green_mirid_bug_00732.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.840,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00735.jpg,6. Green mirid bug/green_mirid_bug_00737.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.820,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00738.jpg,6. Green mirid bug/green_mirid_bug_00739.jpg,green mirid bug,green mirid bug,sscd_sample_review,cos=0.840; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00742.jpg,6. Green mirid bug/green_mirid_bug_00743.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.840,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00744.jpg,6. Green mirid bug/green_mirid_bug_00745.jpg,green mirid bug,green mirid bug,sscd_sample_review,cos=0.825; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00746.jpg,6. Green mirid bug/green_mirid_bug_00747.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.824,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00750.jpg,6. Green mirid bug/green_mirid_bug_00751.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.850; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00754.jpg,6. Green mirid bug/green_mirid_bug_00755.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.813,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00763.jpg,6. Green mirid bug/green_mirid_bug_00765.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.788,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00768.jpg,6. Green mirid bug/green_mirid_bug_00769.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.826,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00772.jpg,6. Green mirid bug/green_mirid_bug_00773.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.752,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00774.jpg,6. Green mirid bug/green_mirid_bug_00775.jpg,green mirid bug,green mirid bug,sscd_sample_review,cos=0.813; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00777.jpg,6. Green mirid bug/green_mirid_bug_00778.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.781,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00782.jpg,6. Green mirid bug/green_mirid_bug_00783.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.890; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00787.jpg,6. Green mirid bug/green_mirid_bug_00788.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.837,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00790.jpg,6. Green mirid bug/green_mirid_bug_00791.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.895; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00792.jpg,6. Green mirid bug/green_mirid_bug_00793.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.821,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00794.jpg,6. Green mirid bug/green_mirid_bug_00795.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.858; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00798.jpg,6. Green mirid bug/green_mirid_bug_00799.jpg,green mirid bug,green mirid bug,sscd_sample_review,cos=0.801; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00801.jpg,6. Green mirid bug/green_mirid_bug_00803.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.884; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00804.jpg,6. Green mirid bug/green_mirid_bug_00805.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.846,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00806.jpg,6. Green mirid bug/green_mirid_bug_00807.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.852; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00809.jpg,6. Green mirid bug/green_mirid_bug_00810.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.890; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00816.jpg,6. Green mirid bug/green_mirid_bug_00817.jpg,green mirid bug,green mirid bug,hash_band_review,hamming=14,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00818.jpg,6. Green mirid bug/green_mirid_bug_00819.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.810,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00820.jpg,6. Green mirid bug/green_mirid_bug_00821.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.766,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00832.jpg,6. Green mirid bug/green_mirid_bug_00833.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.769,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00838.jpg,6. Green mirid bug/green_mirid_bug_00839.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.830,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00840.jpg,6. Green mirid bug/green_mirid_bug_00841.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.798,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00848.jpg,6. Green mirid bug/green_mirid_bug_00849.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.865; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00855.jpg,6. Green mirid bug/green_mirid_bug_00856.jpg,green mirid bug,green mirid bug,hash_band_review,hamming=24,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00857.jpg,6. Green mirid bug/green_mirid_bug_00858.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.884; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00865.jpg,6. Green mirid bug/green_mirid_bug_00866.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.809,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00867.jpg,6. Green mirid bug/green_mirid_bug_00868.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.855; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00871.jpg,6. Green mirid bug/green_mirid_bug_00873.jpg,green mirid bug,green mirid bug,hash_band_review,hamming=22,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00875.jpg,6. Green mirid bug/green_mirid_bug_00876.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.847,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00877.jpg,6. Green mirid bug/green_mirid_bug_00879.jpg,green mirid bug,green mirid bug,sscd_sample_review,cos=0.837; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00881.jpg,6. Green mirid bug/green_mirid_bug_00882.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.876; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00883.jpg,6. Green mirid bug/green_mirid_bug_00884.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.869; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00885.jpg,6. Green mirid bug/green_mirid_bug_00886.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.754,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00887.jpg,6. Green mirid bug/green_mirid_bug_00888.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.821,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00889.jpg,6. Green mirid bug/green_mirid_bug_00890.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.820,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00889.jpg,6. Green mirid bug/green_mirid_bug_00891.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.837,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00892.jpg,6. Green mirid bug/green_mirid_bug_00893.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.828,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00896.jpg,6. Green mirid bug/green_mirid_bug_00897.jpg,green mirid bug,green mirid bug,sscd_sample_review,cos=0.791; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00898.jpg,6. Green mirid bug/green_mirid_bug_00899.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.824,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00898.jpg,6. Green mirid bug/green_mirid_bug_00900.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.754,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00900.jpg,6. Green mirid bug/green_mirid_bug_00901.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.883; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00902.jpg,6. Green mirid bug/green_mirid_bug_00903.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.883; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00904.jpg,6. Green mirid bug/green_mirid_bug_00905.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.791,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00907.jpg,6. Green mirid bug/green_mirid_bug_00908.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.878; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00909.jpg,6. Green mirid bug/green_mirid_bug_00910.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.849,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00911.jpg,6. Green mirid bug/green_mirid_bug_00912.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.838,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00915.jpg,6. Green mirid bug/green_mirid_bug_00916.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.877; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00917.jpg,6. Green mirid bug/green_mirid_bug_00918.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.872; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00921.jpg,6. Green mirid bug/green_mirid_bug_00922.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.841,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00923.jpg,6. Green mirid bug/green_mirid_bug_00924.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.897; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00927.jpg,6. Green mirid bug/green_mirid_bug_00928.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.883; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00934.jpg,6. Green mirid bug/green_mirid_bug_00935.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.881; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00936.jpg,6. Green mirid bug/green_mirid_bug_00937.jpg,green mirid bug,green mirid bug,sscd_sample_review,cos=0.833; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00938.jpg,6. Green mirid bug/green_mirid_bug_00939.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.843,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00942.jpg,6. Green mirid bug/green_mirid_bug_00943.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.882; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00944.jpg,6. Green mirid bug/green_mirid_bug_00945.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.864; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00946.jpg,6. Green mirid bug/green_mirid_bug_00947.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.911; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00948.jpg,6. Green mirid bug/green_mirid_bug_00949.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.850; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00950.jpg,6. Green mirid bug/green_mirid_bug_00951.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.939; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00961.jpg,6. Green mirid bug/green_mirid_bug_00962.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.854; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00963.jpg,6. Green mirid bug/green_mirid_bug_00964.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.784,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00976.jpg,6. Green mirid bug/green_mirid_bug_00977.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.873; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00978.jpg,6. Green mirid bug/green_mirid_bug_00979.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.885; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00982.jpg,6. Green mirid bug/green_mirid_bug_00983.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.814,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00987.jpg,6. Green mirid bug/green_mirid_bug_00988.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.813,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_00989.jpg,6. Green mirid bug/green_mirid_bug_00990.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.756,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_01001.jpg,6. Green mirid bug/green_mirid_bug_01003.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.819,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_01006.jpg,6. Green mirid bug/green_mirid_bug_01007.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.879; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_01008.jpg,6. Green mirid bug/green_mirid_bug_01009.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.824,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_01010.jpg,6. Green mirid bug/green_mirid_bug_01011.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.833,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_01012.jpg,6. Green mirid bug/green_mirid_bug_01013.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.812,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_01014.jpg,6. Green mirid bug/green_mirid_bug_01015.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.820,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_01016.jpg,6. Green mirid bug/green_mirid_bug_01017.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.763,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_01018.jpg,6. Green mirid bug/green_mirid_bug_01019.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.825,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_01022.jpg,6. Green mirid bug/green_mirid_bug_01023.jpg,green mirid bug,green mirid bug,sscd_individual,cos=0.768,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_01024.jpg,6. Green mirid bug/green_mirid_bug_01025.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.851; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_01048.jpg,6. Green mirid bug/green_mirid_bug_01049.jpg,green mirid bug,green mirid bug,hash_band_review,hamming=24,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_01072.jpg,6. Green mirid bug/green_mirid_bug_01073.jpg,green mirid bug,green mirid bug,hash_band_review,hamming=23,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_01107.jpg,6. Green mirid bug/green_mirid_bug_01108.jpg,green mirid bug,green mirid bug,sscd_bin_rule,cos=0.854; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,6. Green mirid bug/green_mirid_bug_01132.jpg,6. Green mirid bug/green_mirid_bug_01160.jpg,green mirid bug,green mirid bug,sscd_sample_review,cos=0.771; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00017.jpg,7. Healthy leaf/healthy_00021.jpg,healthy,healthy,sscd_individual,cos=0.833,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00040.jpg,7. Healthy leaf/healthy_00041.jpg,healthy,healthy,sscd_bin_rule,cos=0.854; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00135.jpg,7. Healthy leaf/healthy_00137.jpg,healthy,healthy,sscd_individual,cos=0.849,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00168.jpg,7. Healthy leaf/healthy_00169.jpg,healthy,healthy,sscd_individual,cos=0.836,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00204.jpg,7. Healthy leaf/healthy_00206.jpg,healthy,healthy,sscd_bin_rule,cos=0.856; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00215.jpg,7. Healthy leaf/healthy_00217.jpg,healthy,healthy,sscd_bin_rule,cos=0.856; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00232.jpg,7. Healthy leaf/healthy_00234.jpg,healthy,healthy,sscd_individual,cos=0.826,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00289.jpg,7. Healthy leaf/healthy_00290.jpg,healthy,healthy,sscd_individual,cos=0.756,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00291.jpg,7. Healthy leaf/healthy_00292.jpg,healthy,healthy,sscd_individual,cos=0.812,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00291.jpg,7. Healthy leaf/healthy_00293.jpg,healthy,healthy,sscd_individual,cos=0.773,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00291.jpg,7. Healthy leaf/healthy_00294.jpg,healthy,healthy,sscd_individual,cos=0.767,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00292.jpg,7. Healthy leaf/healthy_00293.jpg,healthy,healthy,sscd_individual,cos=0.849,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00292.jpg,7. Healthy leaf/healthy_00294.jpg,healthy,healthy,sscd_individual,cos=0.838,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00293.jpg,7. Healthy leaf/healthy_00294.jpg,healthy,healthy,hash_band_review,hamming=16,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00296.jpg,7. Healthy leaf/healthy_00297.jpg,healthy,healthy,sscd_bin_rule,cos=0.897; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00308.jpg,7. Healthy leaf/healthy_00309.jpg,healthy,healthy,sscd_bin_rule,cos=0.937; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00308.jpg,7. Healthy leaf/healthy_00310.jpg,healthy,healthy,sscd_bin_rule,cos=0.889; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00309.jpg,7. Healthy leaf/healthy_00310.jpg,healthy,healthy,sscd_bin_rule,cos=0.856; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00322.jpg,7. Healthy leaf/healthy_00323.jpg,healthy,healthy,sscd_individual,cos=0.846,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00331.jpg,7. Healthy leaf/healthy_00332.jpg,healthy,healthy,sscd_bin_rule,cos=0.929; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00333.jpg,7. Healthy leaf/healthy_00334.jpg,healthy,healthy,sscd_bin_rule,cos=0.923; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00343.jpg,7. Healthy leaf/healthy_00344.jpg,healthy,healthy,sscd_bin_rule,cos=0.899; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00345.jpg,7. Healthy leaf/healthy_00346.jpg,healthy,healthy,sscd_bin_rule,cos=0.937; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00350.jpg,7. Healthy leaf/healthy_00351.jpg,healthy,healthy,sscd_bin_rule,cos=0.914; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00361.jpg,7. Healthy leaf/healthy_00362.jpg,healthy,healthy,sscd_bin_rule,cos=0.853; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00363.jpg,7. Healthy leaf/healthy_00364.jpg,healthy,healthy,sscd_bin_rule,cos=0.914; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00394.jpg,7. Healthy leaf/healthy_00396.jpg,healthy,healthy,sscd_individual,cos=0.754,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00402.jpg,7. Healthy leaf/healthy_00403.jpg,healthy,healthy,sscd_individual,cos=0.813,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00426.jpg,7. Healthy leaf/healthy_00449.jpg,healthy,healthy,sscd_individual,cos=0.755,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00547.jpg,7. Healthy leaf/healthy_00549.jpg,healthy,healthy,sscd_individual,cos=0.783,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00726.jpg,7. Healthy leaf/healthy_00727.jpg,healthy,healthy,sscd_bin_rule,cos=0.944; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00745.jpg,7. Healthy leaf/healthy_00746.jpg,healthy,healthy,sscd_individual,cos=0.824,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00749.jpg,7. Healthy leaf/healthy_00750.jpg,healthy,healthy,sscd_individual,cos=0.828,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00751.jpg,7. Healthy leaf/healthy_00752.jpg,healthy,healthy,sscd_bin_rule,cos=0.909; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00759.jpg,7. Healthy leaf/healthy_00760.jpg,healthy,healthy,sscd_individual,cos=0.848,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00761.jpg,7. Healthy leaf/healthy_00762.jpg,healthy,healthy,sscd_bin_rule,cos=0.889; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00766.jpg,7. Healthy leaf/healthy_00767.jpg,healthy,healthy,sscd_bin_rule,cos=0.861; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00773.jpg,7. Healthy leaf/healthy_00774.jpg,healthy,healthy,sscd_bin_rule,cos=0.885; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00775.jpg,7. Healthy leaf/healthy_00776.jpg,healthy,healthy,sscd_individual,cos=0.847,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00783.jpg,7. Healthy leaf/healthy_00784.jpg,healthy,healthy,sscd_individual,cos=0.841,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00786.jpg,7. Healthy leaf/healthy_00787.jpg,healthy,healthy,sscd_bin_rule,cos=0.875; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00788.jpg,7. Healthy leaf/healthy_00789.jpg,healthy,healthy,sscd_bin_rule,cos=0.874; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00790.jpg,7. Healthy leaf/healthy_00791.jpg,healthy,healthy,sscd_individual,cos=0.836,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00792.jpg,7. Healthy leaf/healthy_00793.jpg,healthy,healthy,sscd_bin_rule,cos=0.886; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00794.jpg,7. Healthy leaf/healthy_00795.jpg,healthy,healthy,sscd_individual,cos=0.836,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00796.jpg,7. Healthy leaf/healthy_00797.jpg,healthy,healthy,sscd_bin_rule,cos=0.889; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00798.jpg,7. Healthy leaf/healthy_00799.jpg,healthy,healthy,human_second_review,cos=0.837; blind consensus,near-duplicate,Aliyu Tetengi Ibrahim; Ibrahim Hayatu Hassan; Vijayakanthan Ganesalingam,2026-10-03
+tealeafbd,7. Healthy leaf/healthy_00800.jpg,7. Healthy leaf/healthy_00801.jpg,healthy,healthy,sscd_individual,cos=0.841,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00802.jpg,7. Healthy leaf/healthy_00803.jpg,healthy,healthy,sscd_bin_rule,cos=0.904; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00811.jpg,7. Healthy leaf/healthy_00812.jpg,healthy,healthy,sscd_individual,cos=0.816,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00815.jpg,7. Healthy leaf/healthy_00816.jpg,healthy,healthy,sscd_individual,cos=0.794,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00817.jpg,7. Healthy leaf/healthy_00818.jpg,healthy,healthy,sscd_bin_rule,cos=0.896; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00819.jpg,7. Healthy leaf/healthy_00820.jpg,healthy,healthy,sscd_bin_rule,cos=0.869; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00835.jpg,7. Healthy leaf/healthy_00839.jpg,healthy,healthy,sscd_individual,cos=0.788,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00837.jpg,7. Healthy leaf/healthy_00838.jpg,healthy,healthy,sscd_sample_review,cos=0.825; sampled,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00839.jpg,7. Healthy leaf/healthy_00840.jpg,healthy,healthy,sscd_bin_rule,cos=0.855; s*=0.85,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00843.jpg,7. Healthy leaf/healthy_00844.jpg,healthy,healthy,sscd_individual,cos=0.835,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00845.jpg,7. Healthy leaf/healthy_00846.jpg,healthy,healthy,sscd_individual,cos=0.840,near-duplicate,first-pass review,2026-09-29
+tealeafbd,7. Healthy leaf/healthy_00847.jpg,7. Healthy leaf/healthy_00848.jpg,healthy,healthy,sscd_bin_rule,cos=0.903; s*=0.85,near-duplicate,first-pass review,2026-09-29

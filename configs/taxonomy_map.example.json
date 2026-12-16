@@ -1,0 +1,27 @@
+{
+  "tea_leaf_disease": {
+    "algal spot": "algal leaf spot",
+    "brown blight": "brown blight",
+    "gray blight": "gray blight",
+    "healthy": "healthy",
+    "helopeltis": "helopeltis",
+    "red spot": "red spot"
+  },
+  "tealeafbd": {
+    "algal leaf spot": "algal leaf spot",
+    "brown blight": "brown blight",
+    "gray blight": "gray blight",
+    "healthy": "healthy",
+    "helopolis": null,
+    "red spider": null,
+    "green mirid bug": null
+  },
+  "sri_lankan": {
+    "algal leaf spot": "algal leaf spot",
+    "black blight": null,
+    "blister blight": null,
+    "gray blight": "gray blight",
+    "spider mites": null,
+    "healthy": "healthy"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "dataset": {
+    "key": "tealeafbd",
+    "display_name": "teaLeafBD: Tea Leaf Disease Detection",
+    "source_url": "https://www.kaggle.com/datasets/bmshahriaalam/tealeafbd-tea-leaf-disease-detection",
+    "license": "CC BY 4.0",
+    "expected_classes": 7,
+    "root": "C:\\Users\\garba_24000002\\Documents\\Ibrahim\\Tea leaf paper\\teaLeafBD",
+    "doi": "10.17632/744vznw5k2.3",
+    "repository_version": "3",
+    "reported_counts": {
+      "repository_images": 5276
+    },
+    "notes": [
+      "Repository version 3 reports 5,276 images; some associated publications report 5,278. Use the immutable manifest count and explain any discrepancy."
+    ],
+    "raw_subdir": null,
+    "augmented_subdir": null,
+    "metadata_file": null,
+    "has_offline_augmentation": false,
+    "generic_folders": [
+      "data",
+      "dataset",
+      "images",
+      "image",
+      "train",
+      "training",
+      "test",
+      "validation",
+      "valid",
+      "val",
+      "original",
+      "raw",
+      "augmented"
+    ],
+    "class_aliases": {
+      "healthy leaf": "healthy",
+      "tea algal leaf spot": "algal leaf spot",
+      "red spider": "red spider"
+    }
+  },
+  "root": "C:\\Users\\garba_24000002\\Documents\\Ibrahim\\Tea leaf paper\\teaLeafBD",
+  "metadata_path": null,
+  "split_seed": 42,
+  "near_duplicate_hamming": 8,
+  "duplicate_links_csv": "C:\\Users\\garba_24000002\\Documents\\Ibrahim\\Tea leaf paper\\tea_leaf_publication_pipeline_v3\\configs\\duplicate_links.csv",
+  "duplicate_links_sha256": "d0c11602e1f8fe51dbe4234582573d66b380ac2def22cdf917f649c8eedf21af",
+  "n_duplicate_links": 590,
+  "excluded_counts": [
+    [
+      "verified_cross_class_duplicate",
+      2
+    ]
+  ],
+  "manifest_sha256": "1b856f239476e97bd4d574ce727d7491186d6d41762d580d1ced2499a24c964b",
+  "manifest_content_sha256": "7b77bd8fb5a2b988c5edac59fb2f7cb233b777ed22e7c430a2f3306fe26aa73f",
+  "n_filename_heuristic_augmented": 0,
+  "augmentation_heuristic_audit": null,
+  "class_to_idx": {
+    "algal leaf spot": 0,
+    "brown blight": 1,
+    "gray blight": 2,
+    "green mirid bug": 3,
+    "healthy": 4,
+    "helopeltis": 5,
+    "red spider": 6
+  },
+  "n_discovered": 5276,
+  "n_included": 5274,
+  "n_invalid": 0,
+  "n_independent_groups": 4735,
+  "split_counts": {
+    "algal leaf spot": {
+      "test": 64,
+      "train": 293,
+      "val": 61
+    },
+    "brown blight": {
+      "test": 78,
+      "train": 357,
+      "val": 71
+    },
+    "gray blight": {
+      "test": 149,
+      "train": 709,
+      "val": 155
+    },
+    "green mirid bug": {
+      "test": 187,
+      "train": 898,
+      "val": 196
+    },
+    "healthy": {
+      "test": 139,
+      "train": 658,
+      "val": 138
+    },
+    "helopeltis": {
+      "test": 96,
+      "train": 423,
+      "val": 87
+    },
+    "red spider": {
+      "test": 74,
+      "train": 363,
+      "val": 78
+    }
+  },
+  "raw_split_counts": {
+    "algal leaf spot": {
+      "test": 64,
+      "train": 293,
+      "val": 61
+    },
+    "brown blight": {
+      "test": 78,
+      "train": 357,
+      "val": 71
+    },
+    "gray blight": {
+      "test": 149,
+      "train": 709,
+      "val": 155
+    },
+    "green mirid bug": {
+      "test": 187,
+      "train": 898,
+      "val": 196
+    },
+    "healthy": {
+      "test": 139,
+      "train": 658,
+      "val": 138
+    },
+    "helopeltis": {
+      "test": 96,
+      "train": 423,
+      "val": 87
+    },
+    "red spider": {
+      "test": 74,
+      "train": 363,
+      "val": 78
+    }
+  },
+  "augmentation_counts": {},
+  "invalid_images": [],
+  "duplicate_conflicts": [
+    {
+      "type": "verified_cross_class",
+      "labels": [
+        "helopeltis",
+        "green mirid bug"
+      ],
+      "paths": [
+        "4. Helopeltis/helopeltis_00354.jpg",
+        "6. Green mirid bug/green_mirid_bug_00776.jpg"
+      ],
+      "source": "sscd_individual"
+    }
+  ],
+  "augmentation_link_methods": [
+    [
+      "raw_filename",
+      5276
+    ]
+  ]
+}

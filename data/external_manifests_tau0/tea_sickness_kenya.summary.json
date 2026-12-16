@@ -1,0 +1,51 @@
+{
+  "dataset": {
+    "key": "tea_sickness_kenya",
+    "display_name": "Tea sickness dataset (Kenya)",
+    "source_url": "https://data.mendeley.com/datasets/j32xdt2ff5/2",
+    "license": "CC BY 4.0",
+    "expected_classes": 8,
+    "root": "data\\external\\tea sickness dataset",
+    "doi": "10.17632/j32xdt2ff5.2",
+    "repository_version": "2",
+    "reported_counts": {},
+    "notes": [
+      "Kimutai and Foerster; Johnstone Boiyon farm, Bomet county, Kenya; clone 1510."
+    ],
+    "raw_subdir": null,
+    "augmented_subdir": null,
+    "metadata_file": null,
+    "has_offline_augmentation": false,
+    "generic_folders": [
+      "data",
+      "dataset",
+      "images",
+      "image",
+      "train",
+      "training",
+      "test",
+      "validation",
+      "valid",
+      "val",
+      "original",
+      "raw",
+      "augmented"
+    ],
+    "class_aliases": {}
+  },
+  "n_raw_images": 885,
+  "n_invalid": 0,
+  "class_counts": {
+    "red leaf spot": 143,
+    "white spot": 142,
+    "algal leaf": 113,
+    "brown blight": 113,
+    "anthracnose": 100,
+    "bird eye spot": 100,
+    "gray light": 100,
+    "healthy": 74
+  },
+  "n_duplicate_groups": 882,
+  "n_conflicts": 1,
+  "hamming": 0
+}

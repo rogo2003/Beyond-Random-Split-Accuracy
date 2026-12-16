@@ -1,0 +1,140 @@
+{
+  "dataset": {
+    "key": "tea_leaf_disease",
+    "display_name": "Tea_Leaf_Disease",
+    "source_url": "https://www.kaggle.com/datasets/saikatdatta1994/tea-leaf-disease",
+    "license": "Unknown; verify and document permission before publication",
+    "expected_classes": 6,
+    "root": "C:\\Users\\garba_24000002\\Documents\\Ibrahim\\Tea leaf paper\\Tea_Leaf_Disease",
+    "doi": null,
+    "repository_version": null,
+    "reported_counts": {
+      "reported_images": 5867
+    },
+    "notes": [
+      "The Kaggle page must be checked at download time for the exact license/permission terms."
+    ],
+    "raw_subdir": null,
+    "augmented_subdir": null,
+    "metadata_file": null,
+    "has_offline_augmentation": false,
+    "generic_folders": [
+      "data",
+      "dataset",
+      "images",
+      "image",
+      "train",
+      "training",
+      "test",
+      "validation",
+      "valid",
+      "val",
+      "original",
+      "raw",
+      "augmented"
+    ],
+    "class_aliases": {}
+  },
+  "root": "C:\\Users\\garba_24000002\\Documents\\Ibrahim\\Tea leaf paper\\Tea_Leaf_Disease",
+  "metadata_path": null,
+  "split_seed": 42,
+  "near_duplicate_hamming": 8,
+  "duplicate_links_csv": "C:\\Users\\garba_24000002\\Documents\\Ibrahim\\Tea leaf paper\\tea_leaf_publication_pipeline_v3\\configs\\duplicate_links.csv",
+  "duplicate_links_sha256": "d0c11602e1f8fe51dbe4234582573d66b380ac2def22cdf917f649c8eedf21af",
+  "n_duplicate_links": 8,
+  "excluded_counts": [
+    [
+      "keras_augmentation_without_parent",
+      4137
+    ]
+  ],
+  "manifest_sha256": "4480a57872552ae0ebfe8e72968f26d6f68eed26e4510367de074ce25e52cff1",
+  "manifest_content_sha256": "a4d43074cb0c7338e32eea1586fed2451ad68e6361bbfd0a1c6ca62725616507",
+  "n_filename_heuristic_augmented": 0,
+  "augmentation_heuristic_audit": null,
+  "class_to_idx": {
+    "algal spot": 0,
+    "brown blight": 1,
+    "gray blight": 2,
+    "healthy": 3,
+    "helopeltis": 4,
+    "red spot": 5
+  },
+  "n_discovered": 5867,
+  "n_included": 1730,
+  "n_invalid": 0,
+  "n_independent_groups": 1723,
+  "split_counts": {
+    "algal spot": {
+      "test": 45,
+      "train": 207,
+      "val": 45
+    },
+    "brown blight": {
+      "test": 19,
+      "train": 89,
+      "val": 19
+    },
+    "gray blight": {
+      "test": 46,
+      "train": 219,
+      "val": 46
+    },
+    "healthy": {
+      "test": 50,
+      "train": 233,
+      "val": 50
+    },
+    "helopeltis": {
+      "test": 45,
+      "train": 209,
+      "val": 45
+    },
+    "red spot": {
+      "test": 54,
+      "train": 255,
+      "val": 54
+    }
+  },
+  "raw_split_counts": {
+    "algal spot": {
+      "test": 45,
+      "train": 207,
+      "val": 45
+    },
+    "brown blight": {
+      "test": 19,
+      "train": 89,
+      "val": 19
+    },
+    "gray blight": {
+      "test": 46,
+      "train": 219,
+      "val": 46
+    },
+    "healthy": {
+      "test": 50,
+      "train": 233,
+      "val": 50
+    },
+    "helopeltis": {
+      "test": 45,
+      "train": 209,
+      "val": 45
+    },
+    "red spot": {
+      "test": 54,
+      "train": 255,
+      "val": 54
+    }
+  },
+  "augmentation_counts": {},
+  "invalid_images": [],
+  "duplicate_conflicts": [],
+  "augmentation_link_methods": [
+    [
+      "raw_filename",
+      5867
+    ]
+  ]
+}

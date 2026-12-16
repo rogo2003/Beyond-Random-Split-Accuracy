@@ -1,0 +1,61 @@
+{
+  "_notes": [
+    "Canonical label map for the external test-only evaluation (external_test.py). Fixed before any external result is computed.",
+    "Keys are class-folder names after normalization (lower case, underscores and punctuation removed); null = class not evaluated.",
+    "'tea mosquito bug' is the common name of Helopeltis theivora and is mapped to helopeltis.",
+    "Red spider / spider mites / red rust / red leaf spot are left unmapped: equivalence of these labels across laboratories was not confirmed.",
+    "External keys follow the class names published on the dataset pages; confirm them against the downloaded folder names (the tool refuses unmapped labels).",
+    "Blister blight is mapped for the Sri Lankan source only; no external dataset contains it since CS-D was dropped.",
+    "29 Sep 2026: CS-D (Assam) dropped from external testing: the release contains only resized, augmented and median-filtered images (no raw photographs, no augmentation links).",
+    "29 Sep 2026: folder-name alias added after inspecting the download, before any external result: TeaLeafDiseaseBD 'Helopelties' (sic) -> helopeltis."
+  ],
+  "tea_leaf_disease": {
+    "algal spot": "algal leaf spot",
+    "brown blight": "brown blight",
+    "gray blight": "gray blight",
+    "healthy": "healthy",
+    "helopeltis": "helopeltis",
+    "red spot": null
+  },
+  "tealeafbd": {
+    "algal leaf spot": "algal leaf spot",
+    "brown blight": "brown blight",
+    "gray blight": "gray blight",
+    "healthy": "healthy",
+    "helopeltis": "helopeltis",
+    "red spider": null,
+    "green mirid bug": null
+  },
+  "sri_lankan": {
+    "algal leaf spot": "algal leaf spot",
+    "black blight": null,
+    "blister blight": "blister blight",
+    "gray blight": "gray blight",
+    "spider mites": null,
+    "healthy": "healthy"
+  },
+  "tea_sickness_kenya": {
+    "algal leaf spot": "algal leaf spot",
+    "algal leaf": "algal leaf spot",
+    "gray blight": "gray blight",
+    "gray light": "gray blight",
+    "brown blight": "brown blight",
+    "healthy tea leaves": "healthy",
+    "healthy": "healthy",
+    "red leaf spot": null,
+    "birds eyespot": null,
+    "bird eye spot": null,
+    "white spot": null,
+    "anthracnose": null
+  },
+  "tealeafdiseasebd": {
+    "algal leaf spot": "algal leaf spot",
+    "brown blight": "brown blight",
+    "gray blight": "gray blight",
+    "helopeltis": "helopeltis",
+    "healthy": "healthy",
+    "red spider": null,
+    "red rust": null,
+    "helopelties": "helopeltis"
+  }
+}

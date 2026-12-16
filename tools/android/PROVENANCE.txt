@@ -1,0 +1,28 @@
+On-device benchmark binaries (official Google LiteRT tools)
+
+=== USED FOR THE PAPER ===
+litert_android_arm64_benchmark_model  (current LiteRT benchmark_model, CompiledModel runtime)
+
+Source URL : https://storage.googleapis.com/litert/binaries/latest/android_arm64/benchmark_model
+             (linked from https://developers.google.com/edge/litert/next/benchmark)
+Downloaded : 2026-10-03
+Server Last-Modified : Mon, 28 Sep 2026 21:03:58 GMT
+Size       : 8,301,400 bytes
+MD5        : 57KyVC1vNjy8IImn8K4Tyg== (base64; matches the server's x-goog-hash)
+SHA-256    : 6126fba881597ae9ad7f713e752813f41349cd4aa68c9f23e5a7aaea54fb59cf
+Binary     : ELF 64-bit ARM aarch64, Android API 24+, built with NDK r29
+
+Usage:
+  .venv_export\Scripts\python.exe benchmark_android.py --tflite <model.tflite> --model-id <id> ^
+      --benchmark-binary tools\android\litert_android_arm64_benchmark_model
+
+=== NOT USED (kept for the record) ===
+android_aarch64_benchmark_model  (legacy TensorFlow Lite nightly, last build at its URL)
+
+Source URL : https://storage.googleapis.com/tensorflow-nightly-public/prod/tensorflow/release/lite/tools/nightly/latest/android_aarch64_benchmark_model
+Server Last-Modified : Fri, 07 Feb 2025 07:59:51 GMT
+MD5        : 4DKxdNFEPDrLZki/e9tYIg== (base64)
+SHA-256    : 5d45116eb86e3a23ea03318e93bfc8efb4dd0149d4692c127e7b0343faba1374
+Reason not used: its XNNPACK predates the FP16-weight pattern written by ai-edge-quantizer
+("failed to delegate DEPTHWISE_CONV_2D ... failed to prepare"); the current runtime and the
+current binary run the same files fully delegated.

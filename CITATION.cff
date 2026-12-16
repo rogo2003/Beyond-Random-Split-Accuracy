@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article (preferred-citation) and the datasets listed in README.md."
+title: "Leakage-controlled evaluation of compact tea leaf disease classifiers: code and split manifests"
+type: software
+version: "1.1.0"
+date-released: "2026-11-17"
+license: "MIT"
+authors:
+  - family-names: "Hassan"
+    given-names: "Ibrahim Hayatu"
+    affiliation: "Department of Computer Science, Ahmadu Bello University, Zaria, Nigeria"
+    email: "ihhassan@abu.edu.ng"
+  - family-names: "Ibrahim"
+    given-names: "Aliyu Tetengi"
+    affiliation: "Department of Computer Science, Ahmadu Bello University, Zaria, Nigeria"
+  - family-names: "Ganesalingam"
+    given-names: "Vijayakanthan"
+    affiliation: "Department of Computer Science, Faculty of Science, Eastern University, Sri Lanka"
+# TODO: add the repository URL, ORCID iDs and the Zenodo DOI (identifiers) once known.
+preferred-citation:
+  type: article
+  title: "Beyond Random-Split Accuracy: A Leakage-Controlled Evaluation of Compact Tea Leaf Disease Classifiers Across Datasets, Corruptions, and Mobile Deployment"
+  authors:
+    - family-names: "Hassan"
+      given-names: "Ibrahim Hayatu"
+    - family-names: "Ibrahim"
+      given-names: "Aliyu Tetengi"
+    - family-names: "Ganesalingam"
+      given-names: "Vijayakanthan"
+  journal: "Computers and Electronics in Agriculture (submitted)"
+  year: 2026

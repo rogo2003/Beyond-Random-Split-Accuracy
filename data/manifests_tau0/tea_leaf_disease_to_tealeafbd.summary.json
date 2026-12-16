@@ -1,0 +1,26 @@
+{
+  "source_manifest": "data\\manifests\\tea_leaf_disease.csv",
+  "target_manifest": "data\\manifests\\tealeafbd.csv",
+  "taxonomy_map": "configs\\taxonomy_map.json",
+  "source_dataset": "tea_leaf_disease",
+  "target_dataset": "tealeafbd",
+  "canonical_classes": [
+    "algal leaf spot",
+    "brown blight",
+    "gray blight",
+    "healthy",
+    "helopeltis"
+  ],
+  "class_to_idx": {
+    "algal leaf spot": 0,
+    "brown blight": 1,
+    "gray blight": 2,
+    "healthy": 3,
+    "helopeltis": 4
+  },
+  "source_train_n": 3407,
+  "source_val_n": 730,
+  "target_test_n": 522,
+  "target_duplicate_exclusions": [],
+  "manifest_sha256": "38e2a9251d11419a8f5443147b471f05ba7c84ba0e97c7e7b4f8ac2314c42578"
+}
