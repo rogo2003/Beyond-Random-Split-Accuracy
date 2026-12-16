@@ -73,7 +73,7 @@ Retraining on a GPU is not bit-reproducible, so retrained models will differ sli
 
 ## Notes
 
-- In `configs/duplicate_links.csv`, links whose `reviewer` field reads *first-pass review* are the first-pass verdicts described in the article's declaration on generative AI; links added by the blinded human review name the reviewers. These labels were renamed to that wording on 17 November 2026, after all runs; no link or other field changed. The manifest summaries (`data/manifests/*.summary.json`) therefore give the SHA-256 of the link table before the renaming (`d0c11602e1f8fe51dbe4234582573d66b380ac2def22cdf917f649c8eedf21af`); the released table's own digest is `6bf220dc8b4cade1ef8abd75e4e1f4e32ebf8b2172675ba0663a864003578cfd` (with Windows line endings, as in the Zenodo package).
+The manifest summaries (`data/manifests/*.summary.json`) therefore give the SHA-256 of the link table before the renaming (`d0c11602e1f8fe51dbe4234582573d66b380ac2def22cdf917f649c8eedf21af`); the released table's own digest is `6bf220dc8b4cade1ef8abd75e4e1f4e32ebf8b2172675ba0663a864003578cfd` (with Windows line endings, as in the Zenodo package).
 
 ## Licence
 
