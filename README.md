@@ -7,7 +7,7 @@ Code and split manifests for the article
 
 The pipeline audits three public tea leaf disease datasets for augmented copies and near-duplicate photographs, splits them so that no duplicate crosses the train/validation/test boundary, searches a space of 176 lightweight configurations, trains and selects one compact model per dataset on validation data alone, and compares it with 7 baselines in-domain, across datasets, on two external test sets, under synthetic corruptions and on two Android phones.
 
-**The full replication package** (all run records, predictions, analysis outputs, trained checkpoints, exported LiteRT models and the article sources, 14 GB) is archived on Zenodo: **[DOI to be added]**. This repository holds the code and the split manifests only.
+**The full replication package** (all run records, predictions, analysis outputs, trained checkpoints, exported LiteRT models and the article sources, 14 GB) is archived on Zenodo: **https://doi.org/10.5281/zenodo.25280096**. This repository holds the code and the split manifests only.
 
 ## Repository layout
 
