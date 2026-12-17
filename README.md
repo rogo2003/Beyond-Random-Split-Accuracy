@@ -3,7 +3,7 @@
 Code and split manifests for the article
 
 > **Beyond Random-Split Accuracy: A Leakage-Controlled Evaluation of Compact Tea Leaf Disease Classifiers Across Datasets, Corruptions, and Mobile Deployment**
-> I. H. Hassan, A. T. Ibrahim and V. Ganesalingam, submitted to *Computers and Electronics in Agriculture*, 2026.
+> Hayatu Hassan, I., Alhussian, H., Jadid Abdulkadir, S., Aliyu Tetengi, I., Ganesalinga, V., Abubakar, M., & Sada, W., submitted to *Computers and Electronics in Agriculture*, 2026.
 
 The pipeline audits three public tea leaf disease datasets for augmented copies and near-duplicate photographs, splits them so that no duplicate crosses the train/validation/test boundary, searches a space of 176 lightweight configurations, trains and selects one compact model per dataset on validation data alone, and compares it with 7 baselines in-domain, across datasets, on two external test sets, under synthetic corruptions and on two Android phones.
 
